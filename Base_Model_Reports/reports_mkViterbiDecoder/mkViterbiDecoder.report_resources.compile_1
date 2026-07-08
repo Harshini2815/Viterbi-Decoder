@@ -1,0 +1,1446 @@
+ 
+****************************************
+Report : resources
+Design : mkViterbiDecoder
+Version: U-2022.12
+Date   : Sun Nov  9 11:57:14 2025
+****************************************
+
+
+Resource Report for this hierarchy in file
+        /scratch/EE22B022/CS6230/synth/rtl/mkViterbiDecoder.v
+=============================================================================
+| Cell           | Module         | Parameters | Contained Operations       |
+=============================================================================
+| lt_x_1         | DW_cmp         | width=32   | lt_13930 (mkViterbiDecoder.v:13930) |
+| lt_x_2         | DW_cmp         | width=5    | lt_13930_2 (mkViterbiDecoder.v:13930) |
+| add_x_4        | DW01_inc       | width=10   | add_14410 (mkViterbiDecoder.v:14410) |
+| add_x_12       | DW01_inc       | width=5    | add_16555 (mkViterbiDecoder.v:16555) |
+| lt_x_49        | DW_cmp         | width=5    | lt_30082 (mkViterbiDecoder.v:30082) |
+| lt_x_50        | DW_cmp         | width=5    | lt_30083 (mkViterbiDecoder.v:30083) |
+| add_x_51       | DW01_inc       | width=5    | add_30087 (mkViterbiDecoder.v:30087) |
+| add_x_52       | DW01_inc       | width=5    | add_30089 (mkViterbiDecoder.v:30089) |
+| sub_x_53       | DW01_dec       | width=5    | sub_30090 (mkViterbiDecoder.v:30090) |
+| add_x_54       | DW01_inc       | width=10   | add_30093 (mkViterbiDecoder.v:30093) |
+| sub_x_55       | DW01_dec       | width=5    | sub_30100 (mkViterbiDecoder.v:30100) |
+| lt_x_6220      | DW_cmp         | width=32   | lt_13916 (mkViterbiDecoder.v:13916) |
+        |                |            | lt_16548 (mkViterbiDecoder.v:16548) |
+        |                |            | lt_29890 (mkViterbiDecoder.v:29890) |
+        |                |            | lt_29893 (mkViterbiDecoder.v:29893) |
+        |                |            | lt_29896 (mkViterbiDecoder.v:29896) |
+        |                |            | lt_29899 (mkViterbiDecoder.v:29899) |
+        |                |            | lt_29902 (mkViterbiDecoder.v:29902) |
+        |                |            | lt_29905 (mkViterbiDecoder.v:29905) |
+        |                |            | lt_29908 (mkViterbiDecoder.v:29908) |
+        |                |            | lt_29911 (mkViterbiDecoder.v:29911) |
+        |                |            | lt_29914 (mkViterbiDecoder.v:29914) |
+        |                |            | lt_29917 (mkViterbiDecoder.v:29917) |
+        |                |            | lt_29920 (mkViterbiDecoder.v:29920) |
+        |                |            | lt_29923 (mkViterbiDecoder.v:29923) |
+        |                |            | lt_29926 (mkViterbiDecoder.v:29926) |
+        |                |            | lt_29929 (mkViterbiDecoder.v:29929) |
+        |                |            | lt_29932 (mkViterbiDecoder.v:29932) |
+        |                |            | lt_29935 (mkViterbiDecoder.v:29935) |
+        |                |            | lt_29938 (mkViterbiDecoder.v:29938) |
+        |                |            | lt_29941 (mkViterbiDecoder.v:29941) |
+        |                |            | lt_29944 (mkViterbiDecoder.v:29944) |
+        |                |            | lt_29947 (mkViterbiDecoder.v:29947) |
+        |                |            | lt_29950 (mkViterbiDecoder.v:29950) |
+        |                |            | lt_29953 (mkViterbiDecoder.v:29953) |
+        |                |            | lt_29956 (mkViterbiDecoder.v:29956) |
+        |                |            | lt_29959 (mkViterbiDecoder.v:29959) |
+        |                |            | lt_29962 (mkViterbiDecoder.v:29962) |
+        |                |            | lt_29965 (mkViterbiDecoder.v:29965) |
+        |                |            | lt_29968 (mkViterbiDecoder.v:29968) |
+        |                |            | lt_29971 (mkViterbiDecoder.v:29971) |
+        |                |            | lt_29974 (mkViterbiDecoder.v:29974) |
+        |                |            | lt_29977 (mkViterbiDecoder.v:29977) |
+        |                |            | lt_29980 (mkViterbiDecoder.v:29980) |
+        |                |            | lt_29983 (mkViterbiDecoder.v:29983) |
+        |                |            | lt_29986 (mkViterbiDecoder.v:29986) |
+        |                |            | lt_29989 (mkViterbiDecoder.v:29989) |
+        |                |            | lt_29992 (mkViterbiDecoder.v:29992) |
+        |                |            | lt_29995 (mkViterbiDecoder.v:29995) |
+        |                |            | lt_29998 (mkViterbiDecoder.v:29998) |
+        |                |            | lt_30001 (mkViterbiDecoder.v:30001) |
+        |                |            | lt_30004 (mkViterbiDecoder.v:30004) |
+        |                |            | lt_30007 (mkViterbiDecoder.v:30007) |
+        |                |            | lt_30010 (mkViterbiDecoder.v:30010) |
+        |                |            | lt_30013 (mkViterbiDecoder.v:30013) |
+        |                |            | lt_30016 (mkViterbiDecoder.v:30016) |
+        |                |            | lt_30019 (mkViterbiDecoder.v:30019) |
+        |                |            | lt_30022 (mkViterbiDecoder.v:30022) |
+        |                |            | lt_30025 (mkViterbiDecoder.v:30025) |
+        |                |            | lt_30028 (mkViterbiDecoder.v:30028) |
+        |                |            | lt_30031 (mkViterbiDecoder.v:30031) |
+        |                |            | lt_30034 (mkViterbiDecoder.v:30034) |
+        |                |            | lt_30037 (mkViterbiDecoder.v:30037) |
+        |                |            | lt_30040 (mkViterbiDecoder.v:30040) |
+        |                |            | lt_30043 (mkViterbiDecoder.v:30043) |
+        |                |            | lt_30046 (mkViterbiDecoder.v:30046) |
+        |                |            | lt_30049 (mkViterbiDecoder.v:30049) |
+        |                |            | lt_30052 (mkViterbiDecoder.v:30052) |
+        |                |            | lt_30055 (mkViterbiDecoder.v:30055) |
+        |                |            | lt_30058 (mkViterbiDecoder.v:30058) |
+        |                |            | lt_30061 (mkViterbiDecoder.v:30061) |
+        |                |            | lt_30064 (mkViterbiDecoder.v:30064) |
+        |                |            | lt_30067 (mkViterbiDecoder.v:30067) |
+        |                |            | lt_30070 (mkViterbiDecoder.v:30070) |
+        |                |            | lt_30073 (mkViterbiDecoder.v:30073) |
+        |                |            | lt_30076 (mkViterbiDecoder.v:30076) |
+        |                |            | lt_30079 (mkViterbiDecoder.v:30079) |
+| *cell*10600    | DW_decode_en   | width=11   | eq_16556 (mkViterbiDecoder.v:16556) |
+        |                |            | eq_16561 (mkViterbiDecoder.v:16561) |
+        |                |            | eq_16566 (mkViterbiDecoder.v:16566) |
+        |                |            | eq_16571 (mkViterbiDecoder.v:16571) |
+        |                |            | eq_16576 (mkViterbiDecoder.v:16576) |
+        |                |            | eq_16582 (mkViterbiDecoder.v:16582) |
+        |                |            | eq_16588 (mkViterbiDecoder.v:16588) |
+        |                |            | eq_16594 (mkViterbiDecoder.v:16594) |
+        |                |            | eq_16600 (mkViterbiDecoder.v:16600) |
+        |                |            | eq_16606 (mkViterbiDecoder.v:16606) |
+        |                |            | eq_16612 (mkViterbiDecoder.v:16612) |
+        |                |            | eq_16618 (mkViterbiDecoder.v:16618) |
+        |                |            | eq_16624 (mkViterbiDecoder.v:16624) |
+        |                |            | eq_16630 (mkViterbiDecoder.v:16630) |
+        |                |            | eq_16636 (mkViterbiDecoder.v:16636) |
+        |                |            | eq_16641 (mkViterbiDecoder.v:16641) |
+        |                |            | eq_16647 (mkViterbiDecoder.v:16647) |
+        |                |            | eq_16653 (mkViterbiDecoder.v:16653) |
+        |                |            | eq_16659 (mkViterbiDecoder.v:16659) |
+        |                |            | eq_16665 (mkViterbiDecoder.v:16665) |
+        |                |            | eq_16671 (mkViterbiDecoder.v:16671) |
+        |                |            | eq_16677 (mkViterbiDecoder.v:16677) |
+        |                |            | eq_16683 (mkViterbiDecoder.v:16683) |
+        |                |            | eq_16689 (mkViterbiDecoder.v:16689) |
+        |                |            | eq_16695 (mkViterbiDecoder.v:16695) |
+        |                |            | eq_16701 (mkViterbiDecoder.v:16701) |
+        |                |            | eq_16706 (mkViterbiDecoder.v:16706) |
+        |                |            | eq_16712 (mkViterbiDecoder.v:16712) |
+        |                |            | eq_16718 (mkViterbiDecoder.v:16718) |
+        |                |            | eq_16724 (mkViterbiDecoder.v:16724) |
+        |                |            | eq_16766 (mkViterbiDecoder.v:16766) |
+        |                |            | eq_16831 (mkViterbiDecoder.v:16831) |
+        |                |            | eq_16896 (mkViterbiDecoder.v:16896) |
+        |                |            | eq_16961 (mkViterbiDecoder.v:16961) |
+        |                |            | eq_17026 (mkViterbiDecoder.v:17026) |
+        |                |            | eq_17091 (mkViterbiDecoder.v:17091) |
+        |                |            | eq_17156 (mkViterbiDecoder.v:17156) |
+        |                |            | eq_17221 (mkViterbiDecoder.v:17221) |
+        |                |            | eq_17226 (mkViterbiDecoder.v:17226) |
+        |                |            | eq_17291 (mkViterbiDecoder.v:17291) |
+        |                |            | eq_17356 (mkViterbiDecoder.v:17356) |
+        |                |            | eq_17421 (mkViterbiDecoder.v:17421) |
+        |                |            | eq_17486 (mkViterbiDecoder.v:17486) |
+        |                |            | eq_17551 (mkViterbiDecoder.v:17551) |
+        |                |            | eq_17616 (mkViterbiDecoder.v:17616) |
+        |                |            | eq_17681 (mkViterbiDecoder.v:17681) |
+        |                |            | eq_17746 (mkViterbiDecoder.v:17746) |
+        |                |            | eq_17811 (mkViterbiDecoder.v:17811) |
+        |                |            | eq_17876 (mkViterbiDecoder.v:17876) |
+        |                |            | eq_17881 (mkViterbiDecoder.v:17881) |
+        |                |            | eq_17946 (mkViterbiDecoder.v:17946) |
+        |                |            | eq_18011 (mkViterbiDecoder.v:18011) |
+        |                |            | eq_18076 (mkViterbiDecoder.v:18076) |
+        |                |            | eq_18141 (mkViterbiDecoder.v:18141) |
+        |                |            | eq_18206 (mkViterbiDecoder.v:18206) |
+        |                |            | eq_18271 (mkViterbiDecoder.v:18271) |
+        |                |            | eq_18336 (mkViterbiDecoder.v:18336) |
+        |                |            | eq_18401 (mkViterbiDecoder.v:18401) |
+        |                |            | eq_18466 (mkViterbiDecoder.v:18466) |
+        |                |            | eq_18531 (mkViterbiDecoder.v:18531) |
+        |                |            | eq_18536 (mkViterbiDecoder.v:18536) |
+        |                |            | eq_18601 (mkViterbiDecoder.v:18601) |
+        |                |            | eq_18666 (mkViterbiDecoder.v:18666) |
+        |                |            | eq_18731 (mkViterbiDecoder.v:18731) |
+        |                |            | eq_18796 (mkViterbiDecoder.v:18796) |
+        |                |            | eq_18861 (mkViterbiDecoder.v:18861) |
+        |                |            | eq_18926 (mkViterbiDecoder.v:18926) |
+        |                |            | eq_18991 (mkViterbiDecoder.v:18991) |
+        |                |            | eq_19056 (mkViterbiDecoder.v:19056) |
+        |                |            | eq_19121 (mkViterbiDecoder.v:19121) |
+        |                |            | eq_19186 (mkViterbiDecoder.v:19186) |
+        |                |            | eq_19191 (mkViterbiDecoder.v:19191) |
+        |                |            | eq_19256 (mkViterbiDecoder.v:19256) |
+        |                |            | eq_19321 (mkViterbiDecoder.v:19321) |
+        |                |            | eq_19386 (mkViterbiDecoder.v:19386) |
+        |                |            | eq_19451 (mkViterbiDecoder.v:19451) |
+        |                |            | eq_19516 (mkViterbiDecoder.v:19516) |
+        |                |            | eq_19581 (mkViterbiDecoder.v:19581) |
+        |                |            | eq_19646 (mkViterbiDecoder.v:19646) |
+        |                |            | eq_19711 (mkViterbiDecoder.v:19711) |
+        |                |            | eq_19776 (mkViterbiDecoder.v:19776) |
+        |                |            | eq_19841 (mkViterbiDecoder.v:19841) |
+        |                |            | eq_19846 (mkViterbiDecoder.v:19846) |
+        |                |            | eq_19911 (mkViterbiDecoder.v:19911) |
+        |                |            | eq_19976 (mkViterbiDecoder.v:19976) |
+        |                |            | eq_20041 (mkViterbiDecoder.v:20041) |
+        |                |            | eq_20106 (mkViterbiDecoder.v:20106) |
+        |                |            | eq_20171 (mkViterbiDecoder.v:20171) |
+        |                |            | eq_20236 (mkViterbiDecoder.v:20236) |
+        |                |            | eq_20301 (mkViterbiDecoder.v:20301) |
+        |                |            | eq_20366 (mkViterbiDecoder.v:20366) |
+        |                |            | eq_20431 (mkViterbiDecoder.v:20431) |
+        |                |            | eq_20496 (mkViterbiDecoder.v:20496) |
+        |                |            | eq_20501 (mkViterbiDecoder.v:20501) |
+        |                |            | eq_20566 (mkViterbiDecoder.v:20566) |
+        |                |            | eq_20631 (mkViterbiDecoder.v:20631) |
+        |                |            | eq_20696 (mkViterbiDecoder.v:20696) |
+        |                |            | eq_20761 (mkViterbiDecoder.v:20761) |
+        |                |            | eq_20826 (mkViterbiDecoder.v:20826) |
+        |                |            | eq_20891 (mkViterbiDecoder.v:20891) |
+        |                |            | eq_20956 (mkViterbiDecoder.v:20956) |
+        |                |            | eq_21021 (mkViterbiDecoder.v:21021) |
+        |                |            | eq_21086 (mkViterbiDecoder.v:21086) |
+        |                |            | eq_21151 (mkViterbiDecoder.v:21151) |
+        |                |            | eq_21156 (mkViterbiDecoder.v:21156) |
+        |                |            | eq_21221 (mkViterbiDecoder.v:21221) |
+        |                |            | eq_21286 (mkViterbiDecoder.v:21286) |
+        |                |            | eq_21351 (mkViterbiDecoder.v:21351) |
+        |                |            | eq_21416 (mkViterbiDecoder.v:21416) |
+        |                |            | eq_21481 (mkViterbiDecoder.v:21481) |
+        |                |            | eq_21546 (mkViterbiDecoder.v:21546) |
+        |                |            | eq_21611 (mkViterbiDecoder.v:21611) |
+        |                |            | eq_21676 (mkViterbiDecoder.v:21676) |
+        |                |            | eq_21741 (mkViterbiDecoder.v:21741) |
+        |                |            | eq_21806 (mkViterbiDecoder.v:21806) |
+        |                |            | eq_21811 (mkViterbiDecoder.v:21811) |
+        |                |            | eq_21876 (mkViterbiDecoder.v:21876) |
+        |                |            | eq_21941 (mkViterbiDecoder.v:21941) |
+        |                |            | eq_22006 (mkViterbiDecoder.v:22006) |
+        |                |            | eq_22071 (mkViterbiDecoder.v:22071) |
+        |                |            | eq_22136 (mkViterbiDecoder.v:22136) |
+        |                |            | eq_22201 (mkViterbiDecoder.v:22201) |
+        |                |            | eq_22266 (mkViterbiDecoder.v:22266) |
+        |                |            | eq_22331 (mkViterbiDecoder.v:22331) |
+        |                |            | eq_22396 (mkViterbiDecoder.v:22396) |
+        |                |            | eq_22461 (mkViterbiDecoder.v:22461) |
+        |                |            | eq_22466 (mkViterbiDecoder.v:22466) |
+        |                |            | eq_22531 (mkViterbiDecoder.v:22531) |
+        |                |            | eq_22596 (mkViterbiDecoder.v:22596) |
+        |                |            | eq_22661 (mkViterbiDecoder.v:22661) |
+        |                |            | eq_22726 (mkViterbiDecoder.v:22726) |
+        |                |            | eq_22791 (mkViterbiDecoder.v:22791) |
+        |                |            | eq_22856 (mkViterbiDecoder.v:22856) |
+        |                |            | eq_22921 (mkViterbiDecoder.v:22921) |
+        |                |            | eq_22986 (mkViterbiDecoder.v:22986) |
+        |                |            | eq_23051 (mkViterbiDecoder.v:23051) |
+        |                |            | eq_23116 (mkViterbiDecoder.v:23116) |
+        |                |            | eq_23121 (mkViterbiDecoder.v:23121) |
+        |                |            | eq_23126 (mkViterbiDecoder.v:23126) |
+        |                |            | eq_23191 (mkViterbiDecoder.v:23191) |
+        |                |            | eq_23256 (mkViterbiDecoder.v:23256) |
+        |                |            | eq_23321 (mkViterbiDecoder.v:23321) |
+        |                |            | eq_23386 (mkViterbiDecoder.v:23386) |
+        |                |            | eq_23439 (mkViterbiDecoder.v:23439) |
+        |                |            | eq_23444 (mkViterbiDecoder.v:23444) |
+        |                |            | eq_23449 (mkViterbiDecoder.v:23449) |
+        |                |            | eq_23454 (mkViterbiDecoder.v:23454) |
+        |                |            | eq_23459 (mkViterbiDecoder.v:23459) |
+        |                |            | eq_23464 (mkViterbiDecoder.v:23464) |
+        |                |            | eq_23469 (mkViterbiDecoder.v:23469) |
+        |                |            | eq_23474 (mkViterbiDecoder.v:23474) |
+        |                |            | eq_23479 (mkViterbiDecoder.v:23479) |
+        |                |            | eq_23484 (mkViterbiDecoder.v:23484) |
+        |                |            | eq_23489 (mkViterbiDecoder.v:23489) |
+        |                |            | eq_23494 (mkViterbiDecoder.v:23494) |
+        |                |            | eq_23499 (mkViterbiDecoder.v:23499) |
+        |                |            | eq_23504 (mkViterbiDecoder.v:23504) |
+        |                |            | eq_23509 (mkViterbiDecoder.v:23509) |
+        |                |            | eq_23514 (mkViterbiDecoder.v:23514) |
+        |                |            | eq_23519 (mkViterbiDecoder.v:23519) |
+        |                |            | eq_23524 (mkViterbiDecoder.v:23524) |
+        |                |            | eq_23529 (mkViterbiDecoder.v:23529) |
+        |                |            | eq_23534 (mkViterbiDecoder.v:23534) |
+        |                |            | eq_23539 (mkViterbiDecoder.v:23539) |
+        |                |            | eq_23544 (mkViterbiDecoder.v:23544) |
+        |                |            | eq_23549 (mkViterbiDecoder.v:23549) |
+        |                |            | eq_23554 (mkViterbiDecoder.v:23554) |
+        |                |            | eq_23559 (mkViterbiDecoder.v:23559) |
+        |                |            | eq_23564 (mkViterbiDecoder.v:23564) |
+        |                |            | eq_23569 (mkViterbiDecoder.v:23569) |
+        |                |            | eq_23574 (mkViterbiDecoder.v:23574) |
+        |                |            | eq_23579 (mkViterbiDecoder.v:23579) |
+        |                |            | eq_23584 (mkViterbiDecoder.v:23584) |
+        |                |            | eq_23589 (mkViterbiDecoder.v:23589) |
+        |                |            | eq_23594 (mkViterbiDecoder.v:23594) |
+        |                |            | eq_23599 (mkViterbiDecoder.v:23599) |
+        |                |            | eq_23604 (mkViterbiDecoder.v:23604) |
+        |                |            | eq_23609 (mkViterbiDecoder.v:23609) |
+        |                |            | eq_23614 (mkViterbiDecoder.v:23614) |
+        |                |            | eq_23619 (mkViterbiDecoder.v:23619) |
+        |                |            | eq_23624 (mkViterbiDecoder.v:23624) |
+        |                |            | eq_23629 (mkViterbiDecoder.v:23629) |
+        |                |            | eq_23634 (mkViterbiDecoder.v:23634) |
+        |                |            | eq_23639 (mkViterbiDecoder.v:23639) |
+        |                |            | eq_23644 (mkViterbiDecoder.v:23644) |
+        |                |            | eq_23649 (mkViterbiDecoder.v:23649) |
+        |                |            | eq_23654 (mkViterbiDecoder.v:23654) |
+        |                |            | eq_23659 (mkViterbiDecoder.v:23659) |
+        |                |            | eq_23664 (mkViterbiDecoder.v:23664) |
+        |                |            | eq_23669 (mkViterbiDecoder.v:23669) |
+        |                |            | eq_23674 (mkViterbiDecoder.v:23674) |
+        |                |            | eq_23679 (mkViterbiDecoder.v:23679) |
+        |                |            | eq_23684 (mkViterbiDecoder.v:23684) |
+        |                |            | eq_23689 (mkViterbiDecoder.v:23689) |
+        |                |            | eq_23694 (mkViterbiDecoder.v:23694) |
+        |                |            | eq_23699 (mkViterbiDecoder.v:23699) |
+        |                |            | eq_23704 (mkViterbiDecoder.v:23704) |
+        |                |            | eq_23709 (mkViterbiDecoder.v:23709) |
+        |                |            | eq_23714 (mkViterbiDecoder.v:23714) |
+        |                |            | eq_23719 (mkViterbiDecoder.v:23719) |
+        |                |            | eq_23724 (mkViterbiDecoder.v:23724) |
+        |                |            | eq_23729 (mkViterbiDecoder.v:23729) |
+        |                |            | eq_23734 (mkViterbiDecoder.v:23734) |
+        |                |            | eq_23739 (mkViterbiDecoder.v:23739) |
+        |                |            | eq_23744 (mkViterbiDecoder.v:23744) |
+        |                |            | eq_23749 (mkViterbiDecoder.v:23749) |
+        |                |            | eq_23754 (mkViterbiDecoder.v:23754) |
+        |                |            | eq_23759 (mkViterbiDecoder.v:23759) |
+        |                |            | eq_23764 (mkViterbiDecoder.v:23764) |
+        |                |            | eq_23769 (mkViterbiDecoder.v:23769) |
+        |                |            | eq_23774 (mkViterbiDecoder.v:23774) |
+        |                |            | eq_23779 (mkViterbiDecoder.v:23779) |
+        |                |            | eq_23784 (mkViterbiDecoder.v:23784) |
+        |                |            | eq_23789 (mkViterbiDecoder.v:23789) |
+        |                |            | eq_23794 (mkViterbiDecoder.v:23794) |
+        |                |            | eq_23799 (mkViterbiDecoder.v:23799) |
+        |                |            | eq_23804 (mkViterbiDecoder.v:23804) |
+        |                |            | eq_23809 (mkViterbiDecoder.v:23809) |
+        |                |            | eq_23814 (mkViterbiDecoder.v:23814) |
+        |                |            | eq_23819 (mkViterbiDecoder.v:23819) |
+        |                |            | eq_23824 (mkViterbiDecoder.v:23824) |
+        |                |            | eq_23829 (mkViterbiDecoder.v:23829) |
+        |                |            | eq_23834 (mkViterbiDecoder.v:23834) |
+        |                |            | eq_23839 (mkViterbiDecoder.v:23839) |
+        |                |            | eq_23844 (mkViterbiDecoder.v:23844) |
+        |                |            | eq_23849 (mkViterbiDecoder.v:23849) |
+        |                |            | eq_23854 (mkViterbiDecoder.v:23854) |
+        |                |            | eq_23859 (mkViterbiDecoder.v:23859) |
+        |                |            | eq_23864 (mkViterbiDecoder.v:23864) |
+        |                |            | eq_23869 (mkViterbiDecoder.v:23869) |
+        |                |            | eq_23874 (mkViterbiDecoder.v:23874) |
+        |                |            | eq_23879 (mkViterbiDecoder.v:23879) |
+        |                |            | eq_23884 (mkViterbiDecoder.v:23884) |
+        |                |            | eq_23889 (mkViterbiDecoder.v:23889) |
+        |                |            | eq_23894 (mkViterbiDecoder.v:23894) |
+        |                |            | eq_23899 (mkViterbiDecoder.v:23899) |
+        |                |            | eq_23904 (mkViterbiDecoder.v:23904) |
+        |                |            | eq_23909 (mkViterbiDecoder.v:23909) |
+        |                |            | eq_23914 (mkViterbiDecoder.v:23914) |
+        |                |            | eq_23919 (mkViterbiDecoder.v:23919) |
+        |                |            | eq_23924 (mkViterbiDecoder.v:23924) |
+        |                |            | eq_23929 (mkViterbiDecoder.v:23929) |
+        |                |            | eq_23934 (mkViterbiDecoder.v:23934) |
+        |                |            | eq_23939 (mkViterbiDecoder.v:23939) |
+        |                |            | eq_23944 (mkViterbiDecoder.v:23944) |
+        |                |            | eq_23949 (mkViterbiDecoder.v:23949) |
+        |                |            | eq_23954 (mkViterbiDecoder.v:23954) |
+        |                |            | eq_23959 (mkViterbiDecoder.v:23959) |
+        |                |            | eq_23964 (mkViterbiDecoder.v:23964) |
+        |                |            | eq_23969 (mkViterbiDecoder.v:23969) |
+        |                |            | eq_23974 (mkViterbiDecoder.v:23974) |
+        |                |            | eq_23979 (mkViterbiDecoder.v:23979) |
+        |                |            | eq_23984 (mkViterbiDecoder.v:23984) |
+        |                |            | eq_23989 (mkViterbiDecoder.v:23989) |
+        |                |            | eq_23994 (mkViterbiDecoder.v:23994) |
+        |                |            | eq_23999 (mkViterbiDecoder.v:23999) |
+        |                |            | eq_24004 (mkViterbiDecoder.v:24004) |
+        |                |            | eq_24009 (mkViterbiDecoder.v:24009) |
+        |                |            | eq_24014 (mkViterbiDecoder.v:24014) |
+        |                |            | eq_24019 (mkViterbiDecoder.v:24019) |
+        |                |            | eq_24024 (mkViterbiDecoder.v:24024) |
+        |                |            | eq_24029 (mkViterbiDecoder.v:24029) |
+        |                |            | eq_24034 (mkViterbiDecoder.v:24034) |
+        |                |            | eq_24039 (mkViterbiDecoder.v:24039) |
+        |                |            | eq_24044 (mkViterbiDecoder.v:24044) |
+        |                |            | eq_24049 (mkViterbiDecoder.v:24049) |
+        |                |            | eq_24054 (mkViterbiDecoder.v:24054) |
+        |                |            | eq_24059 (mkViterbiDecoder.v:24059) |
+        |                |            | eq_24064 (mkViterbiDecoder.v:24064) |
+        |                |            | eq_24069 (mkViterbiDecoder.v:24069) |
+        |                |            | eq_24074 (mkViterbiDecoder.v:24074) |
+        |                |            | eq_24079 (mkViterbiDecoder.v:24079) |
+        |                |            | eq_24084 (mkViterbiDecoder.v:24084) |
+        |                |            | eq_24089 (mkViterbiDecoder.v:24089) |
+        |                |            | eq_24094 (mkViterbiDecoder.v:24094) |
+        |                |            | eq_24099 (mkViterbiDecoder.v:24099) |
+        |                |            | eq_24104 (mkViterbiDecoder.v:24104) |
+        |                |            | eq_24109 (mkViterbiDecoder.v:24109) |
+        |                |            | eq_24114 (mkViterbiDecoder.v:24114) |
+        |                |            | eq_24119 (mkViterbiDecoder.v:24119) |
+        |                |            | eq_24124 (mkViterbiDecoder.v:24124) |
+        |                |            | eq_24129 (mkViterbiDecoder.v:24129) |
+        |                |            | eq_24134 (mkViterbiDecoder.v:24134) |
+        |                |            | eq_24139 (mkViterbiDecoder.v:24139) |
+        |                |            | eq_24144 (mkViterbiDecoder.v:24144) |
+        |                |            | eq_24149 (mkViterbiDecoder.v:24149) |
+        |                |            | eq_24154 (mkViterbiDecoder.v:24154) |
+        |                |            | eq_24159 (mkViterbiDecoder.v:24159) |
+        |                |            | eq_24164 (mkViterbiDecoder.v:24164) |
+        |                |            | eq_24169 (mkViterbiDecoder.v:24169) |
+        |                |            | eq_24174 (mkViterbiDecoder.v:24174) |
+        |                |            | eq_24179 (mkViterbiDecoder.v:24179) |
+        |                |            | eq_24184 (mkViterbiDecoder.v:24184) |
+        |                |            | eq_24189 (mkViterbiDecoder.v:24189) |
+        |                |            | eq_24194 (mkViterbiDecoder.v:24194) |
+        |                |            | eq_24199 (mkViterbiDecoder.v:24199) |
+        |                |            | eq_24204 (mkViterbiDecoder.v:24204) |
+        |                |            | eq_24209 (mkViterbiDecoder.v:24209) |
+        |                |            | eq_24214 (mkViterbiDecoder.v:24214) |
+        |                |            | eq_24219 (mkViterbiDecoder.v:24219) |
+        |                |            | eq_24224 (mkViterbiDecoder.v:24224) |
+        |                |            | eq_24229 (mkViterbiDecoder.v:24229) |
+        |                |            | eq_24234 (mkViterbiDecoder.v:24234) |
+        |                |            | eq_24239 (mkViterbiDecoder.v:24239) |
+        |                |            | eq_24244 (mkViterbiDecoder.v:24244) |
+        |                |            | eq_24249 (mkViterbiDecoder.v:24249) |
+        |                |            | eq_24254 (mkViterbiDecoder.v:24254) |
+        |                |            | eq_24259 (mkViterbiDecoder.v:24259) |
+        |                |            | eq_24264 (mkViterbiDecoder.v:24264) |
+        |                |            | eq_24269 (mkViterbiDecoder.v:24269) |
+        |                |            | eq_24274 (mkViterbiDecoder.v:24274) |
+        |                |            | eq_24279 (mkViterbiDecoder.v:24279) |
+        |                |            | eq_24284 (mkViterbiDecoder.v:24284) |
+        |                |            | eq_24289 (mkViterbiDecoder.v:24289) |
+        |                |            | eq_24294 (mkViterbiDecoder.v:24294) |
+        |                |            | eq_24299 (mkViterbiDecoder.v:24299) |
+        |                |            | eq_24304 (mkViterbiDecoder.v:24304) |
+        |                |            | eq_24309 (mkViterbiDecoder.v:24309) |
+        |                |            | eq_24314 (mkViterbiDecoder.v:24314) |
+        |                |            | eq_24319 (mkViterbiDecoder.v:24319) |
+        |                |            | eq_24324 (mkViterbiDecoder.v:24324) |
+        |                |            | eq_24329 (mkViterbiDecoder.v:24329) |
+        |                |            | eq_24334 (mkViterbiDecoder.v:24334) |
+        |                |            | eq_24339 (mkViterbiDecoder.v:24339) |
+        |                |            | eq_24344 (mkViterbiDecoder.v:24344) |
+        |                |            | eq_24349 (mkViterbiDecoder.v:24349) |
+        |                |            | eq_24354 (mkViterbiDecoder.v:24354) |
+        |                |            | eq_24359 (mkViterbiDecoder.v:24359) |
+        |                |            | eq_24364 (mkViterbiDecoder.v:24364) |
+        |                |            | eq_24369 (mkViterbiDecoder.v:24369) |
+        |                |            | eq_24374 (mkViterbiDecoder.v:24374) |
+        |                |            | eq_24379 (mkViterbiDecoder.v:24379) |
+        |                |            | eq_24384 (mkViterbiDecoder.v:24384) |
+        |                |            | eq_24389 (mkViterbiDecoder.v:24389) |
+        |                |            | eq_24394 (mkViterbiDecoder.v:24394) |
+        |                |            | eq_24399 (mkViterbiDecoder.v:24399) |
+        |                |            | eq_24404 (mkViterbiDecoder.v:24404) |
+        |                |            | eq_24409 (mkViterbiDecoder.v:24409) |
+        |                |            | eq_24414 (mkViterbiDecoder.v:24414) |
+        |                |            | eq_24419 (mkViterbiDecoder.v:24419) |
+        |                |            | eq_24424 (mkViterbiDecoder.v:24424) |
+        |                |            | eq_24429 (mkViterbiDecoder.v:24429) |
+        |                |            | eq_24434 (mkViterbiDecoder.v:24434) |
+        |                |            | eq_24439 (mkViterbiDecoder.v:24439) |
+        |                |            | eq_24444 (mkViterbiDecoder.v:24444) |
+        |                |            | eq_24449 (mkViterbiDecoder.v:24449) |
+        |                |            | eq_24454 (mkViterbiDecoder.v:24454) |
+        |                |            | eq_24459 (mkViterbiDecoder.v:24459) |
+        |                |            | eq_24464 (mkViterbiDecoder.v:24464) |
+        |                |            | eq_24469 (mkViterbiDecoder.v:24469) |
+        |                |            | eq_24474 (mkViterbiDecoder.v:24474) |
+        |                |            | eq_24479 (mkViterbiDecoder.v:24479) |
+        |                |            | eq_24484 (mkViterbiDecoder.v:24484) |
+        |                |            | eq_24489 (mkViterbiDecoder.v:24489) |
+        |                |            | eq_24494 (mkViterbiDecoder.v:24494) |
+        |                |            | eq_24499 (mkViterbiDecoder.v:24499) |
+        |                |            | eq_24504 (mkViterbiDecoder.v:24504) |
+        |                |            | eq_24509 (mkViterbiDecoder.v:24509) |
+        |                |            | eq_24514 (mkViterbiDecoder.v:24514) |
+        |                |            | eq_24519 (mkViterbiDecoder.v:24519) |
+        |                |            | eq_24524 (mkViterbiDecoder.v:24524) |
+        |                |            | eq_24529 (mkViterbiDecoder.v:24529) |
+        |                |            | eq_24534 (mkViterbiDecoder.v:24534) |
+        |                |            | eq_24539 (mkViterbiDecoder.v:24539) |
+        |                |            | eq_24544 (mkViterbiDecoder.v:24544) |
+        |                |            | eq_24549 (mkViterbiDecoder.v:24549) |
+        |                |            | eq_24554 (mkViterbiDecoder.v:24554) |
+        |                |            | eq_24559 (mkViterbiDecoder.v:24559) |
+        |                |            | eq_24564 (mkViterbiDecoder.v:24564) |
+        |                |            | eq_24569 (mkViterbiDecoder.v:24569) |
+        |                |            | eq_24574 (mkViterbiDecoder.v:24574) |
+        |                |            | eq_24579 (mkViterbiDecoder.v:24579) |
+        |                |            | eq_24584 (mkViterbiDecoder.v:24584) |
+        |                |            | eq_24589 (mkViterbiDecoder.v:24589) |
+        |                |            | eq_24594 (mkViterbiDecoder.v:24594) |
+        |                |            | eq_24599 (mkViterbiDecoder.v:24599) |
+        |                |            | eq_24604 (mkViterbiDecoder.v:24604) |
+        |                |            | eq_24609 (mkViterbiDecoder.v:24609) |
+        |                |            | eq_24614 (mkViterbiDecoder.v:24614) |
+        |                |            | eq_24619 (mkViterbiDecoder.v:24619) |
+        |                |            | eq_24624 (mkViterbiDecoder.v:24624) |
+        |                |            | eq_24629 (mkViterbiDecoder.v:24629) |
+        |                |            | eq_24634 (mkViterbiDecoder.v:24634) |
+        |                |            | eq_24639 (mkViterbiDecoder.v:24639) |
+        |                |            | eq_24644 (mkViterbiDecoder.v:24644) |
+        |                |            | eq_24649 (mkViterbiDecoder.v:24649) |
+        |                |            | eq_24654 (mkViterbiDecoder.v:24654) |
+        |                |            | eq_24659 (mkViterbiDecoder.v:24659) |
+        |                |            | eq_24664 (mkViterbiDecoder.v:24664) |
+        |                |            | eq_24669 (mkViterbiDecoder.v:24669) |
+        |                |            | eq_24674 (mkViterbiDecoder.v:24674) |
+        |                |            | eq_24679 (mkViterbiDecoder.v:24679) |
+        |                |            | eq_24684 (mkViterbiDecoder.v:24684) |
+        |                |            | eq_24689 (mkViterbiDecoder.v:24689) |
+        |                |            | eq_24694 (mkViterbiDecoder.v:24694) |
+        |                |            | eq_24699 (mkViterbiDecoder.v:24699) |
+        |                |            | eq_24704 (mkViterbiDecoder.v:24704) |
+        |                |            | eq_24709 (mkViterbiDecoder.v:24709) |
+        |                |            | eq_24714 (mkViterbiDecoder.v:24714) |
+        |                |            | eq_24719 (mkViterbiDecoder.v:24719) |
+        |                |            | eq_24724 (mkViterbiDecoder.v:24724) |
+        |                |            | eq_24729 (mkViterbiDecoder.v:24729) |
+        |                |            | eq_24734 (mkViterbiDecoder.v:24734) |
+        |                |            | eq_24739 (mkViterbiDecoder.v:24739) |
+        |                |            | eq_24744 (mkViterbiDecoder.v:24744) |
+        |                |            | eq_24749 (mkViterbiDecoder.v:24749) |
+        |                |            | eq_24754 (mkViterbiDecoder.v:24754) |
+        |                |            | eq_24759 (mkViterbiDecoder.v:24759) |
+        |                |            | eq_24764 (mkViterbiDecoder.v:24764) |
+        |                |            | eq_24769 (mkViterbiDecoder.v:24769) |
+        |                |            | eq_24774 (mkViterbiDecoder.v:24774) |
+        |                |            | eq_24779 (mkViterbiDecoder.v:24779) |
+        |                |            | eq_24784 (mkViterbiDecoder.v:24784) |
+        |                |            | eq_24789 (mkViterbiDecoder.v:24789) |
+        |                |            | eq_24794 (mkViterbiDecoder.v:24794) |
+        |                |            | eq_24799 (mkViterbiDecoder.v:24799) |
+        |                |            | eq_24804 (mkViterbiDecoder.v:24804) |
+        |                |            | eq_24809 (mkViterbiDecoder.v:24809) |
+        |                |            | eq_24814 (mkViterbiDecoder.v:24814) |
+        |                |            | eq_24819 (mkViterbiDecoder.v:24819) |
+        |                |            | eq_24824 (mkViterbiDecoder.v:24824) |
+        |                |            | eq_24829 (mkViterbiDecoder.v:24829) |
+        |                |            | eq_24834 (mkViterbiDecoder.v:24834) |
+        |                |            | eq_24839 (mkViterbiDecoder.v:24839) |
+        |                |            | eq_24844 (mkViterbiDecoder.v:24844) |
+        |                |            | eq_24849 (mkViterbiDecoder.v:24849) |
+        |                |            | eq_24854 (mkViterbiDecoder.v:24854) |
+        |                |            | eq_24859 (mkViterbiDecoder.v:24859) |
+        |                |            | eq_24864 (mkViterbiDecoder.v:24864) |
+        |                |            | eq_24869 (mkViterbiDecoder.v:24869) |
+        |                |            | eq_24874 (mkViterbiDecoder.v:24874) |
+        |                |            | eq_24879 (mkViterbiDecoder.v:24879) |
+        |                |            | eq_24884 (mkViterbiDecoder.v:24884) |
+        |                |            | eq_24889 (mkViterbiDecoder.v:24889) |
+        |                |            | eq_24894 (mkViterbiDecoder.v:24894) |
+        |                |            | eq_24899 (mkViterbiDecoder.v:24899) |
+        |                |            | eq_24904 (mkViterbiDecoder.v:24904) |
+        |                |            | eq_24909 (mkViterbiDecoder.v:24909) |
+        |                |            | eq_24914 (mkViterbiDecoder.v:24914) |
+        |                |            | eq_24919 (mkViterbiDecoder.v:24919) |
+        |                |            | eq_24924 (mkViterbiDecoder.v:24924) |
+        |                |            | eq_24929 (mkViterbiDecoder.v:24929) |
+        |                |            | eq_24934 (mkViterbiDecoder.v:24934) |
+        |                |            | eq_24939 (mkViterbiDecoder.v:24939) |
+        |                |            | eq_24944 (mkViterbiDecoder.v:24944) |
+        |                |            | eq_24949 (mkViterbiDecoder.v:24949) |
+        |                |            | eq_24954 (mkViterbiDecoder.v:24954) |
+        |                |            | eq_24959 (mkViterbiDecoder.v:24959) |
+        |                |            | eq_24964 (mkViterbiDecoder.v:24964) |
+        |                |            | eq_24969 (mkViterbiDecoder.v:24969) |
+        |                |            | eq_24974 (mkViterbiDecoder.v:24974) |
+        |                |            | eq_24979 (mkViterbiDecoder.v:24979) |
+        |                |            | eq_24984 (mkViterbiDecoder.v:24984) |
+        |                |            | eq_24989 (mkViterbiDecoder.v:24989) |
+        |                |            | eq_24994 (mkViterbiDecoder.v:24994) |
+        |                |            | eq_24999 (mkViterbiDecoder.v:24999) |
+        |                |            | eq_25004 (mkViterbiDecoder.v:25004) |
+        |                |            | eq_25009 (mkViterbiDecoder.v:25009) |
+        |                |            | eq_25014 (mkViterbiDecoder.v:25014) |
+        |                |            | eq_25019 (mkViterbiDecoder.v:25019) |
+        |                |            | eq_25024 (mkViterbiDecoder.v:25024) |
+        |                |            | eq_25029 (mkViterbiDecoder.v:25029) |
+        |                |            | eq_25034 (mkViterbiDecoder.v:25034) |
+        |                |            | eq_25039 (mkViterbiDecoder.v:25039) |
+        |                |            | eq_25044 (mkViterbiDecoder.v:25044) |
+        |                |            | eq_25049 (mkViterbiDecoder.v:25049) |
+        |                |            | eq_25054 (mkViterbiDecoder.v:25054) |
+        |                |            | eq_25059 (mkViterbiDecoder.v:25059) |
+        |                |            | eq_25064 (mkViterbiDecoder.v:25064) |
+        |                |            | eq_25069 (mkViterbiDecoder.v:25069) |
+        |                |            | eq_25074 (mkViterbiDecoder.v:25074) |
+        |                |            | eq_25079 (mkViterbiDecoder.v:25079) |
+        |                |            | eq_25084 (mkViterbiDecoder.v:25084) |
+        |                |            | eq_25089 (mkViterbiDecoder.v:25089) |
+        |                |            | eq_25094 (mkViterbiDecoder.v:25094) |
+        |                |            | eq_25099 (mkViterbiDecoder.v:25099) |
+        |                |            | eq_25104 (mkViterbiDecoder.v:25104) |
+        |                |            | eq_25109 (mkViterbiDecoder.v:25109) |
+        |                |            | eq_25114 (mkViterbiDecoder.v:25114) |
+        |                |            | eq_25119 (mkViterbiDecoder.v:25119) |
+        |                |            | eq_25124 (mkViterbiDecoder.v:25124) |
+        |                |            | eq_25129 (mkViterbiDecoder.v:25129) |
+        |                |            | eq_25134 (mkViterbiDecoder.v:25134) |
+        |                |            | eq_25139 (mkViterbiDecoder.v:25139) |
+        |                |            | eq_25144 (mkViterbiDecoder.v:25144) |
+        |                |            | eq_25149 (mkViterbiDecoder.v:25149) |
+        |                |            | eq_25154 (mkViterbiDecoder.v:25154) |
+        |                |            | eq_25159 (mkViterbiDecoder.v:25159) |
+        |                |            | eq_25164 (mkViterbiDecoder.v:25164) |
+        |                |            | eq_25169 (mkViterbiDecoder.v:25169) |
+        |                |            | eq_25174 (mkViterbiDecoder.v:25174) |
+        |                |            | eq_25179 (mkViterbiDecoder.v:25179) |
+        |                |            | eq_25184 (mkViterbiDecoder.v:25184) |
+        |                |            | eq_25189 (mkViterbiDecoder.v:25189) |
+        |                |            | eq_25194 (mkViterbiDecoder.v:25194) |
+        |                |            | eq_25199 (mkViterbiDecoder.v:25199) |
+        |                |            | eq_25204 (mkViterbiDecoder.v:25204) |
+        |                |            | eq_25209 (mkViterbiDecoder.v:25209) |
+        |                |            | eq_25214 (mkViterbiDecoder.v:25214) |
+        |                |            | eq_25219 (mkViterbiDecoder.v:25219) |
+        |                |            | eq_25224 (mkViterbiDecoder.v:25224) |
+        |                |            | eq_25229 (mkViterbiDecoder.v:25229) |
+        |                |            | eq_25234 (mkViterbiDecoder.v:25234) |
+        |                |            | eq_25239 (mkViterbiDecoder.v:25239) |
+        |                |            | eq_25244 (mkViterbiDecoder.v:25244) |
+        |                |            | eq_25249 (mkViterbiDecoder.v:25249) |
+        |                |            | eq_25254 (mkViterbiDecoder.v:25254) |
+        |                |            | eq_25259 (mkViterbiDecoder.v:25259) |
+        |                |            | eq_25264 (mkViterbiDecoder.v:25264) |
+        |                |            | eq_25269 (mkViterbiDecoder.v:25269) |
+        |                |            | eq_25274 (mkViterbiDecoder.v:25274) |
+        |                |            | eq_25279 (mkViterbiDecoder.v:25279) |
+        |                |            | eq_25284 (mkViterbiDecoder.v:25284) |
+        |                |            | eq_25289 (mkViterbiDecoder.v:25289) |
+        |                |            | eq_25294 (mkViterbiDecoder.v:25294) |
+        |                |            | eq_25299 (mkViterbiDecoder.v:25299) |
+        |                |            | eq_25304 (mkViterbiDecoder.v:25304) |
+        |                |            | eq_25309 (mkViterbiDecoder.v:25309) |
+        |                |            | eq_25314 (mkViterbiDecoder.v:25314) |
+        |                |            | eq_25319 (mkViterbiDecoder.v:25319) |
+        |                |            | eq_25324 (mkViterbiDecoder.v:25324) |
+        |                |            | eq_25329 (mkViterbiDecoder.v:25329) |
+        |                |            | eq_25334 (mkViterbiDecoder.v:25334) |
+        |                |            | eq_25339 (mkViterbiDecoder.v:25339) |
+        |                |            | eq_25344 (mkViterbiDecoder.v:25344) |
+        |                |            | eq_25349 (mkViterbiDecoder.v:25349) |
+        |                |            | eq_25354 (mkViterbiDecoder.v:25354) |
+        |                |            | eq_25359 (mkViterbiDecoder.v:25359) |
+        |                |            | eq_25364 (mkViterbiDecoder.v:25364) |
+        |                |            | eq_25369 (mkViterbiDecoder.v:25369) |
+        |                |            | eq_25374 (mkViterbiDecoder.v:25374) |
+        |                |            | eq_25379 (mkViterbiDecoder.v:25379) |
+        |                |            | eq_25384 (mkViterbiDecoder.v:25384) |
+        |                |            | eq_25389 (mkViterbiDecoder.v:25389) |
+        |                |            | eq_25394 (mkViterbiDecoder.v:25394) |
+        |                |            | eq_25399 (mkViterbiDecoder.v:25399) |
+        |                |            | eq_25404 (mkViterbiDecoder.v:25404) |
+        |                |            | eq_25409 (mkViterbiDecoder.v:25409) |
+        |                |            | eq_25414 (mkViterbiDecoder.v:25414) |
+        |                |            | eq_25419 (mkViterbiDecoder.v:25419) |
+        |                |            | eq_25424 (mkViterbiDecoder.v:25424) |
+        |                |            | eq_25429 (mkViterbiDecoder.v:25429) |
+        |                |            | eq_25434 (mkViterbiDecoder.v:25434) |
+        |                |            | eq_25439 (mkViterbiDecoder.v:25439) |
+        |                |            | eq_25444 (mkViterbiDecoder.v:25444) |
+        |                |            | eq_25449 (mkViterbiDecoder.v:25449) |
+        |                |            | eq_25454 (mkViterbiDecoder.v:25454) |
+        |                |            | eq_25459 (mkViterbiDecoder.v:25459) |
+        |                |            | eq_25464 (mkViterbiDecoder.v:25464) |
+        |                |            | eq_25469 (mkViterbiDecoder.v:25469) |
+        |                |            | eq_25474 (mkViterbiDecoder.v:25474) |
+        |                |            | eq_25479 (mkViterbiDecoder.v:25479) |
+        |                |            | eq_25484 (mkViterbiDecoder.v:25484) |
+        |                |            | eq_25489 (mkViterbiDecoder.v:25489) |
+        |                |            | eq_25494 (mkViterbiDecoder.v:25494) |
+        |                |            | eq_25499 (mkViterbiDecoder.v:25499) |
+        |                |            | eq_25504 (mkViterbiDecoder.v:25504) |
+        |                |            | eq_25509 (mkViterbiDecoder.v:25509) |
+        |                |            | eq_25514 (mkViterbiDecoder.v:25514) |
+        |                |            | eq_25519 (mkViterbiDecoder.v:25519) |
+        |                |            | eq_25524 (mkViterbiDecoder.v:25524) |
+        |                |            | eq_25529 (mkViterbiDecoder.v:25529) |
+        |                |            | eq_25534 (mkViterbiDecoder.v:25534) |
+        |                |            | eq_25539 (mkViterbiDecoder.v:25539) |
+        |                |            | eq_25544 (mkViterbiDecoder.v:25544) |
+        |                |            | eq_25549 (mkViterbiDecoder.v:25549) |
+        |                |            | eq_25554 (mkViterbiDecoder.v:25554) |
+        |                |            | eq_25559 (mkViterbiDecoder.v:25559) |
+        |                |            | eq_25564 (mkViterbiDecoder.v:25564) |
+        |                |            | eq_25569 (mkViterbiDecoder.v:25569) |
+        |                |            | eq_25574 (mkViterbiDecoder.v:25574) |
+        |                |            | eq_25579 (mkViterbiDecoder.v:25579) |
+        |                |            | eq_25584 (mkViterbiDecoder.v:25584) |
+        |                |            | eq_25589 (mkViterbiDecoder.v:25589) |
+        |                |            | eq_25594 (mkViterbiDecoder.v:25594) |
+        |                |            | eq_25599 (mkViterbiDecoder.v:25599) |
+        |                |            | eq_25604 (mkViterbiDecoder.v:25604) |
+        |                |            | eq_25609 (mkViterbiDecoder.v:25609) |
+        |                |            | eq_25614 (mkViterbiDecoder.v:25614) |
+        |                |            | eq_25619 (mkViterbiDecoder.v:25619) |
+        |                |            | eq_25624 (mkViterbiDecoder.v:25624) |
+        |                |            | eq_25629 (mkViterbiDecoder.v:25629) |
+        |                |            | eq_25634 (mkViterbiDecoder.v:25634) |
+        |                |            | eq_25639 (mkViterbiDecoder.v:25639) |
+        |                |            | eq_25644 (mkViterbiDecoder.v:25644) |
+        |                |            | eq_25649 (mkViterbiDecoder.v:25649) |
+        |                |            | eq_25654 (mkViterbiDecoder.v:25654) |
+        |                |            | eq_25659 (mkViterbiDecoder.v:25659) |
+        |                |            | eq_25664 (mkViterbiDecoder.v:25664) |
+        |                |            | eq_25669 (mkViterbiDecoder.v:25669) |
+        |                |            | eq_25674 (mkViterbiDecoder.v:25674) |
+        |                |            | eq_25679 (mkViterbiDecoder.v:25679) |
+        |                |            | eq_25684 (mkViterbiDecoder.v:25684) |
+        |                |            | eq_25689 (mkViterbiDecoder.v:25689) |
+        |                |            | eq_25694 (mkViterbiDecoder.v:25694) |
+        |                |            | eq_25699 (mkViterbiDecoder.v:25699) |
+        |                |            | eq_25704 (mkViterbiDecoder.v:25704) |
+        |                |            | eq_25709 (mkViterbiDecoder.v:25709) |
+        |                |            | eq_25714 (mkViterbiDecoder.v:25714) |
+        |                |            | eq_25719 (mkViterbiDecoder.v:25719) |
+        |                |            | eq_25724 (mkViterbiDecoder.v:25724) |
+        |                |            | eq_25729 (mkViterbiDecoder.v:25729) |
+        |                |            | eq_25734 (mkViterbiDecoder.v:25734) |
+        |                |            | eq_25739 (mkViterbiDecoder.v:25739) |
+        |                |            | eq_25744 (mkViterbiDecoder.v:25744) |
+        |                |            | eq_25749 (mkViterbiDecoder.v:25749) |
+        |                |            | eq_25754 (mkViterbiDecoder.v:25754) |
+        |                |            | eq_25759 (mkViterbiDecoder.v:25759) |
+        |                |            | eq_25764 (mkViterbiDecoder.v:25764) |
+        |                |            | eq_25769 (mkViterbiDecoder.v:25769) |
+        |                |            | eq_25774 (mkViterbiDecoder.v:25774) |
+        |                |            | eq_25779 (mkViterbiDecoder.v:25779) |
+        |                |            | eq_25784 (mkViterbiDecoder.v:25784) |
+        |                |            | eq_25789 (mkViterbiDecoder.v:25789) |
+        |                |            | eq_25794 (mkViterbiDecoder.v:25794) |
+        |                |            | eq_25799 (mkViterbiDecoder.v:25799) |
+        |                |            | eq_25804 (mkViterbiDecoder.v:25804) |
+        |                |            | eq_25809 (mkViterbiDecoder.v:25809) |
+        |                |            | eq_25814 (mkViterbiDecoder.v:25814) |
+        |                |            | eq_25819 (mkViterbiDecoder.v:25819) |
+        |                |            | eq_25824 (mkViterbiDecoder.v:25824) |
+        |                |            | eq_25829 (mkViterbiDecoder.v:25829) |
+        |                |            | eq_25834 (mkViterbiDecoder.v:25834) |
+        |                |            | eq_25839 (mkViterbiDecoder.v:25839) |
+        |                |            | eq_25844 (mkViterbiDecoder.v:25844) |
+        |                |            | eq_25849 (mkViterbiDecoder.v:25849) |
+        |                |            | eq_25854 (mkViterbiDecoder.v:25854) |
+        |                |            | eq_25859 (mkViterbiDecoder.v:25859) |
+        |                |            | eq_25864 (mkViterbiDecoder.v:25864) |
+        |                |            | eq_25869 (mkViterbiDecoder.v:25869) |
+        |                |            | eq_25874 (mkViterbiDecoder.v:25874) |
+        |                |            | eq_25879 (mkViterbiDecoder.v:25879) |
+        |                |            | eq_25884 (mkViterbiDecoder.v:25884) |
+        |                |            | eq_25889 (mkViterbiDecoder.v:25889) |
+        |                |            | eq_25894 (mkViterbiDecoder.v:25894) |
+        |                |            | eq_25899 (mkViterbiDecoder.v:25899) |
+        |                |            | eq_25904 (mkViterbiDecoder.v:25904) |
+        |                |            | eq_25909 (mkViterbiDecoder.v:25909) |
+        |                |            | eq_25914 (mkViterbiDecoder.v:25914) |
+        |                |            | eq_25919 (mkViterbiDecoder.v:25919) |
+        |                |            | eq_25924 (mkViterbiDecoder.v:25924) |
+        |                |            | eq_25929 (mkViterbiDecoder.v:25929) |
+        |                |            | eq_25934 (mkViterbiDecoder.v:25934) |
+        |                |            | eq_25939 (mkViterbiDecoder.v:25939) |
+        |                |            | eq_25944 (mkViterbiDecoder.v:25944) |
+        |                |            | eq_25949 (mkViterbiDecoder.v:25949) |
+        |                |            | eq_25954 (mkViterbiDecoder.v:25954) |
+        |                |            | eq_25959 (mkViterbiDecoder.v:25959) |
+        |                |            | eq_25964 (mkViterbiDecoder.v:25964) |
+        |                |            | eq_25969 (mkViterbiDecoder.v:25969) |
+        |                |            | eq_25974 (mkViterbiDecoder.v:25974) |
+        |                |            | eq_25979 (mkViterbiDecoder.v:25979) |
+        |                |            | eq_25984 (mkViterbiDecoder.v:25984) |
+        |                |            | eq_25989 (mkViterbiDecoder.v:25989) |
+        |                |            | eq_25994 (mkViterbiDecoder.v:25994) |
+        |                |            | eq_25999 (mkViterbiDecoder.v:25999) |
+        |                |            | eq_26004 (mkViterbiDecoder.v:26004) |
+        |                |            | eq_26009 (mkViterbiDecoder.v:26009) |
+        |                |            | eq_26014 (mkViterbiDecoder.v:26014) |
+        |                |            | eq_26019 (mkViterbiDecoder.v:26019) |
+        |                |            | eq_26024 (mkViterbiDecoder.v:26024) |
+        |                |            | eq_26029 (mkViterbiDecoder.v:26029) |
+        |                |            | eq_26034 (mkViterbiDecoder.v:26034) |
+        |                |            | eq_26039 (mkViterbiDecoder.v:26039) |
+        |                |            | eq_26044 (mkViterbiDecoder.v:26044) |
+        |                |            | eq_26049 (mkViterbiDecoder.v:26049) |
+        |                |            | eq_26054 (mkViterbiDecoder.v:26054) |
+        |                |            | eq_26059 (mkViterbiDecoder.v:26059) |
+        |                |            | eq_26064 (mkViterbiDecoder.v:26064) |
+        |                |            | eq_26069 (mkViterbiDecoder.v:26069) |
+        |                |            | eq_26074 (mkViterbiDecoder.v:26074) |
+        |                |            | eq_26079 (mkViterbiDecoder.v:26079) |
+        |                |            | eq_26084 (mkViterbiDecoder.v:26084) |
+        |                |            | eq_26089 (mkViterbiDecoder.v:26089) |
+        |                |            | eq_26094 (mkViterbiDecoder.v:26094) |
+        |                |            | eq_26099 (mkViterbiDecoder.v:26099) |
+        |                |            | eq_26104 (mkViterbiDecoder.v:26104) |
+        |                |            | eq_26109 (mkViterbiDecoder.v:26109) |
+        |                |            | eq_26114 (mkViterbiDecoder.v:26114) |
+        |                |            | eq_26119 (mkViterbiDecoder.v:26119) |
+        |                |            | eq_26124 (mkViterbiDecoder.v:26124) |
+        |                |            | eq_26129 (mkViterbiDecoder.v:26129) |
+        |                |            | eq_26134 (mkViterbiDecoder.v:26134) |
+        |                |            | eq_26139 (mkViterbiDecoder.v:26139) |
+        |                |            | eq_26144 (mkViterbiDecoder.v:26144) |
+        |                |            | eq_26149 (mkViterbiDecoder.v:26149) |
+        |                |            | eq_26154 (mkViterbiDecoder.v:26154) |
+        |                |            | eq_26159 (mkViterbiDecoder.v:26159) |
+        |                |            | eq_26164 (mkViterbiDecoder.v:26164) |
+        |                |            | eq_26169 (mkViterbiDecoder.v:26169) |
+        |                |            | eq_26174 (mkViterbiDecoder.v:26174) |
+        |                |            | eq_26179 (mkViterbiDecoder.v:26179) |
+        |                |            | eq_26184 (mkViterbiDecoder.v:26184) |
+        |                |            | eq_26189 (mkViterbiDecoder.v:26189) |
+        |                |            | eq_26194 (mkViterbiDecoder.v:26194) |
+        |                |            | eq_26199 (mkViterbiDecoder.v:26199) |
+        |                |            | eq_26204 (mkViterbiDecoder.v:26204) |
+        |                |            | eq_26209 (mkViterbiDecoder.v:26209) |
+        |                |            | eq_26214 (mkViterbiDecoder.v:26214) |
+        |                |            | eq_26219 (mkViterbiDecoder.v:26219) |
+        |                |            | eq_26224 (mkViterbiDecoder.v:26224) |
+        |                |            | eq_26229 (mkViterbiDecoder.v:26229) |
+        |                |            | eq_26234 (mkViterbiDecoder.v:26234) |
+        |                |            | eq_26239 (mkViterbiDecoder.v:26239) |
+        |                |            | eq_26244 (mkViterbiDecoder.v:26244) |
+        |                |            | eq_26249 (mkViterbiDecoder.v:26249) |
+        |                |            | eq_26254 (mkViterbiDecoder.v:26254) |
+        |                |            | eq_26259 (mkViterbiDecoder.v:26259) |
+        |                |            | eq_26264 (mkViterbiDecoder.v:26264) |
+        |                |            | eq_26269 (mkViterbiDecoder.v:26269) |
+        |                |            | eq_26274 (mkViterbiDecoder.v:26274) |
+        |                |            | eq_26279 (mkViterbiDecoder.v:26279) |
+        |                |            | eq_26284 (mkViterbiDecoder.v:26284) |
+        |                |            | eq_26289 (mkViterbiDecoder.v:26289) |
+        |                |            | eq_26294 (mkViterbiDecoder.v:26294) |
+        |                |            | eq_26299 (mkViterbiDecoder.v:26299) |
+        |                |            | eq_26304 (mkViterbiDecoder.v:26304) |
+        |                |            | eq_26309 (mkViterbiDecoder.v:26309) |
+        |                |            | eq_26314 (mkViterbiDecoder.v:26314) |
+        |                |            | eq_26319 (mkViterbiDecoder.v:26319) |
+        |                |            | eq_26324 (mkViterbiDecoder.v:26324) |
+        |                |            | eq_26329 (mkViterbiDecoder.v:26329) |
+        |                |            | eq_26334 (mkViterbiDecoder.v:26334) |
+        |                |            | eq_26339 (mkViterbiDecoder.v:26339) |
+        |                |            | eq_26344 (mkViterbiDecoder.v:26344) |
+        |                |            | eq_26349 (mkViterbiDecoder.v:26349) |
+        |                |            | eq_26354 (mkViterbiDecoder.v:26354) |
+        |                |            | eq_26359 (mkViterbiDecoder.v:26359) |
+        |                |            | eq_26364 (mkViterbiDecoder.v:26364) |
+        |                |            | eq_26369 (mkViterbiDecoder.v:26369) |
+        |                |            | eq_26374 (mkViterbiDecoder.v:26374) |
+        |                |            | eq_26379 (mkViterbiDecoder.v:26379) |
+        |                |            | eq_26384 (mkViterbiDecoder.v:26384) |
+        |                |            | eq_26389 (mkViterbiDecoder.v:26389) |
+        |                |            | eq_26394 (mkViterbiDecoder.v:26394) |
+        |                |            | eq_26399 (mkViterbiDecoder.v:26399) |
+        |                |            | eq_26404 (mkViterbiDecoder.v:26404) |
+        |                |            | eq_26409 (mkViterbiDecoder.v:26409) |
+        |                |            | eq_26414 (mkViterbiDecoder.v:26414) |
+        |                |            | eq_26419 (mkViterbiDecoder.v:26419) |
+        |                |            | eq_26424 (mkViterbiDecoder.v:26424) |
+        |                |            | eq_26429 (mkViterbiDecoder.v:26429) |
+        |                |            | eq_26434 (mkViterbiDecoder.v:26434) |
+        |                |            | eq_26439 (mkViterbiDecoder.v:26439) |
+        |                |            | eq_26444 (mkViterbiDecoder.v:26444) |
+        |                |            | eq_26449 (mkViterbiDecoder.v:26449) |
+        |                |            | eq_26454 (mkViterbiDecoder.v:26454) |
+        |                |            | eq_26459 (mkViterbiDecoder.v:26459) |
+        |                |            | eq_26464 (mkViterbiDecoder.v:26464) |
+        |                |            | eq_26469 (mkViterbiDecoder.v:26469) |
+        |                |            | eq_26474 (mkViterbiDecoder.v:26474) |
+        |                |            | eq_26479 (mkViterbiDecoder.v:26479) |
+        |                |            | eq_26484 (mkViterbiDecoder.v:26484) |
+        |                |            | eq_26489 (mkViterbiDecoder.v:26489) |
+        |                |            | eq_26494 (mkViterbiDecoder.v:26494) |
+        |                |            | eq_26499 (mkViterbiDecoder.v:26499) |
+        |                |            | eq_26504 (mkViterbiDecoder.v:26504) |
+        |                |            | eq_26509 (mkViterbiDecoder.v:26509) |
+        |                |            | eq_26514 (mkViterbiDecoder.v:26514) |
+        |                |            | eq_26519 (mkViterbiDecoder.v:26519) |
+        |                |            | eq_26524 (mkViterbiDecoder.v:26524) |
+        |                |            | eq_26529 (mkViterbiDecoder.v:26529) |
+        |                |            | eq_26534 (mkViterbiDecoder.v:26534) |
+        |                |            | eq_26539 (mkViterbiDecoder.v:26539) |
+        |                |            | eq_26544 (mkViterbiDecoder.v:26544) |
+        |                |            | eq_26549 (mkViterbiDecoder.v:26549) |
+        |                |            | eq_26554 (mkViterbiDecoder.v:26554) |
+        |                |            | eq_26559 (mkViterbiDecoder.v:26559) |
+        |                |            | eq_26564 (mkViterbiDecoder.v:26564) |
+        |                |            | eq_26569 (mkViterbiDecoder.v:26569) |
+        |                |            | eq_26574 (mkViterbiDecoder.v:26574) |
+        |                |            | eq_26579 (mkViterbiDecoder.v:26579) |
+        |                |            | eq_26584 (mkViterbiDecoder.v:26584) |
+        |                |            | eq_26589 (mkViterbiDecoder.v:26589) |
+        |                |            | eq_26594 (mkViterbiDecoder.v:26594) |
+        |                |            | eq_26599 (mkViterbiDecoder.v:26599) |
+        |                |            | eq_26604 (mkViterbiDecoder.v:26604) |
+        |                |            | eq_26609 (mkViterbiDecoder.v:26609) |
+        |                |            | eq_26614 (mkViterbiDecoder.v:26614) |
+        |                |            | eq_26619 (mkViterbiDecoder.v:26619) |
+        |                |            | eq_26624 (mkViterbiDecoder.v:26624) |
+        |                |            | eq_26629 (mkViterbiDecoder.v:26629) |
+        |                |            | eq_26634 (mkViterbiDecoder.v:26634) |
+        |                |            | eq_26639 (mkViterbiDecoder.v:26639) |
+        |                |            | eq_26644 (mkViterbiDecoder.v:26644) |
+        |                |            | eq_26649 (mkViterbiDecoder.v:26649) |
+        |                |            | eq_26654 (mkViterbiDecoder.v:26654) |
+        |                |            | eq_26659 (mkViterbiDecoder.v:26659) |
+        |                |            | eq_26664 (mkViterbiDecoder.v:26664) |
+        |                |            | eq_26669 (mkViterbiDecoder.v:26669) |
+        |                |            | eq_26674 (mkViterbiDecoder.v:26674) |
+        |                |            | eq_26679 (mkViterbiDecoder.v:26679) |
+        |                |            | eq_26684 (mkViterbiDecoder.v:26684) |
+        |                |            | eq_26689 (mkViterbiDecoder.v:26689) |
+        |                |            | eq_26694 (mkViterbiDecoder.v:26694) |
+        |                |            | eq_26699 (mkViterbiDecoder.v:26699) |
+        |                |            | eq_26704 (mkViterbiDecoder.v:26704) |
+        |                |            | eq_26709 (mkViterbiDecoder.v:26709) |
+        |                |            | eq_26714 (mkViterbiDecoder.v:26714) |
+        |                |            | eq_26719 (mkViterbiDecoder.v:26719) |
+        |                |            | eq_26724 (mkViterbiDecoder.v:26724) |
+        |                |            | eq_26729 (mkViterbiDecoder.v:26729) |
+        |                |            | eq_26734 (mkViterbiDecoder.v:26734) |
+        |                |            | eq_26739 (mkViterbiDecoder.v:26739) |
+        |                |            | eq_26744 (mkViterbiDecoder.v:26744) |
+        |                |            | eq_26749 (mkViterbiDecoder.v:26749) |
+        |                |            | eq_26754 (mkViterbiDecoder.v:26754) |
+        |                |            | eq_26759 (mkViterbiDecoder.v:26759) |
+        |                |            | eq_26764 (mkViterbiDecoder.v:26764) |
+        |                |            | eq_26769 (mkViterbiDecoder.v:26769) |
+        |                |            | eq_26774 (mkViterbiDecoder.v:26774) |
+        |                |            | eq_26779 (mkViterbiDecoder.v:26779) |
+        |                |            | eq_26784 (mkViterbiDecoder.v:26784) |
+        |                |            | eq_26789 (mkViterbiDecoder.v:26789) |
+        |                |            | eq_26794 (mkViterbiDecoder.v:26794) |
+        |                |            | eq_26799 (mkViterbiDecoder.v:26799) |
+        |                |            | eq_26804 (mkViterbiDecoder.v:26804) |
+        |                |            | eq_26809 (mkViterbiDecoder.v:26809) |
+        |                |            | eq_26814 (mkViterbiDecoder.v:26814) |
+        |                |            | eq_26819 (mkViterbiDecoder.v:26819) |
+        |                |            | eq_26824 (mkViterbiDecoder.v:26824) |
+        |                |            | eq_26829 (mkViterbiDecoder.v:26829) |
+        |                |            | eq_26834 (mkViterbiDecoder.v:26834) |
+        |                |            | eq_26839 (mkViterbiDecoder.v:26839) |
+        |                |            | eq_26844 (mkViterbiDecoder.v:26844) |
+        |                |            | eq_26849 (mkViterbiDecoder.v:26849) |
+        |                |            | eq_26854 (mkViterbiDecoder.v:26854) |
+        |                |            | eq_26859 (mkViterbiDecoder.v:26859) |
+        |                |            | eq_26864 (mkViterbiDecoder.v:26864) |
+        |                |            | eq_26869 (mkViterbiDecoder.v:26869) |
+        |                |            | eq_26874 (mkViterbiDecoder.v:26874) |
+        |                |            | eq_26879 (mkViterbiDecoder.v:26879) |
+        |                |            | eq_26884 (mkViterbiDecoder.v:26884) |
+        |                |            | eq_26889 (mkViterbiDecoder.v:26889) |
+        |                |            | eq_26894 (mkViterbiDecoder.v:26894) |
+        |                |            | eq_26899 (mkViterbiDecoder.v:26899) |
+        |                |            | eq_26904 (mkViterbiDecoder.v:26904) |
+        |                |            | eq_26909 (mkViterbiDecoder.v:26909) |
+        |                |            | eq_26914 (mkViterbiDecoder.v:26914) |
+        |                |            | eq_26919 (mkViterbiDecoder.v:26919) |
+        |                |            | eq_26924 (mkViterbiDecoder.v:26924) |
+        |                |            | eq_26929 (mkViterbiDecoder.v:26929) |
+        |                |            | eq_26934 (mkViterbiDecoder.v:26934) |
+        |                |            | eq_26939 (mkViterbiDecoder.v:26939) |
+        |                |            | eq_26944 (mkViterbiDecoder.v:26944) |
+        |                |            | eq_26949 (mkViterbiDecoder.v:26949) |
+        |                |            | eq_26954 (mkViterbiDecoder.v:26954) |
+        |                |            | eq_26959 (mkViterbiDecoder.v:26959) |
+        |                |            | eq_26964 (mkViterbiDecoder.v:26964) |
+        |                |            | eq_26969 (mkViterbiDecoder.v:26969) |
+        |                |            | eq_26974 (mkViterbiDecoder.v:26974) |
+        |                |            | eq_26979 (mkViterbiDecoder.v:26979) |
+        |                |            | eq_26984 (mkViterbiDecoder.v:26984) |
+        |                |            | eq_26989 (mkViterbiDecoder.v:26989) |
+        |                |            | eq_26994 (mkViterbiDecoder.v:26994) |
+        |                |            | eq_26999 (mkViterbiDecoder.v:26999) |
+        |                |            | eq_27004 (mkViterbiDecoder.v:27004) |
+        |                |            | eq_27009 (mkViterbiDecoder.v:27009) |
+        |                |            | eq_27014 (mkViterbiDecoder.v:27014) |
+        |                |            | eq_27019 (mkViterbiDecoder.v:27019) |
+        |                |            | eq_27024 (mkViterbiDecoder.v:27024) |
+        |                |            | eq_27029 (mkViterbiDecoder.v:27029) |
+        |                |            | eq_27034 (mkViterbiDecoder.v:27034) |
+        |                |            | eq_27039 (mkViterbiDecoder.v:27039) |
+        |                |            | eq_27044 (mkViterbiDecoder.v:27044) |
+        |                |            | eq_27049 (mkViterbiDecoder.v:27049) |
+        |                |            | eq_27054 (mkViterbiDecoder.v:27054) |
+        |                |            | eq_27059 (mkViterbiDecoder.v:27059) |
+        |                |            | eq_27064 (mkViterbiDecoder.v:27064) |
+        |                |            | eq_27069 (mkViterbiDecoder.v:27069) |
+        |                |            | eq_27074 (mkViterbiDecoder.v:27074) |
+        |                |            | eq_27079 (mkViterbiDecoder.v:27079) |
+        |                |            | eq_27084 (mkViterbiDecoder.v:27084) |
+        |                |            | eq_27089 (mkViterbiDecoder.v:27089) |
+        |                |            | eq_27094 (mkViterbiDecoder.v:27094) |
+        |                |            | eq_27099 (mkViterbiDecoder.v:27099) |
+        |                |            | eq_27104 (mkViterbiDecoder.v:27104) |
+        |                |            | eq_27109 (mkViterbiDecoder.v:27109) |
+        |                |            | eq_27114 (mkViterbiDecoder.v:27114) |
+        |                |            | eq_27119 (mkViterbiDecoder.v:27119) |
+        |                |            | eq_27124 (mkViterbiDecoder.v:27124) |
+        |                |            | eq_27129 (mkViterbiDecoder.v:27129) |
+        |                |            | eq_27134 (mkViterbiDecoder.v:27134) |
+        |                |            | eq_27139 (mkViterbiDecoder.v:27139) |
+        |                |            | eq_27144 (mkViterbiDecoder.v:27144) |
+        |                |            | eq_27149 (mkViterbiDecoder.v:27149) |
+        |                |            | eq_27154 (mkViterbiDecoder.v:27154) |
+        |                |            | eq_27159 (mkViterbiDecoder.v:27159) |
+        |                |            | eq_27164 (mkViterbiDecoder.v:27164) |
+        |                |            | eq_27169 (mkViterbiDecoder.v:27169) |
+        |                |            | eq_27174 (mkViterbiDecoder.v:27174) |
+        |                |            | eq_27179 (mkViterbiDecoder.v:27179) |
+        |                |            | eq_27184 (mkViterbiDecoder.v:27184) |
+        |                |            | eq_27189 (mkViterbiDecoder.v:27189) |
+        |                |            | eq_27194 (mkViterbiDecoder.v:27194) |
+        |                |            | eq_27199 (mkViterbiDecoder.v:27199) |
+        |                |            | eq_27204 (mkViterbiDecoder.v:27204) |
+        |                |            | eq_27209 (mkViterbiDecoder.v:27209) |
+        |                |            | eq_27214 (mkViterbiDecoder.v:27214) |
+        |                |            | eq_27219 (mkViterbiDecoder.v:27219) |
+        |                |            | eq_27224 (mkViterbiDecoder.v:27224) |
+        |                |            | eq_27229 (mkViterbiDecoder.v:27229) |
+        |                |            | eq_27234 (mkViterbiDecoder.v:27234) |
+        |                |            | eq_27239 (mkViterbiDecoder.v:27239) |
+        |                |            | eq_27244 (mkViterbiDecoder.v:27244) |
+        |                |            | eq_27249 (mkViterbiDecoder.v:27249) |
+        |                |            | eq_27254 (mkViterbiDecoder.v:27254) |
+        |                |            | eq_27259 (mkViterbiDecoder.v:27259) |
+        |                |            | eq_27264 (mkViterbiDecoder.v:27264) |
+        |                |            | eq_27269 (mkViterbiDecoder.v:27269) |
+        |                |            | eq_27274 (mkViterbiDecoder.v:27274) |
+        |                |            | eq_27279 (mkViterbiDecoder.v:27279) |
+        |                |            | eq_27284 (mkViterbiDecoder.v:27284) |
+        |                |            | eq_27289 (mkViterbiDecoder.v:27289) |
+        |                |            | eq_27294 (mkViterbiDecoder.v:27294) |
+        |                |            | eq_27299 (mkViterbiDecoder.v:27299) |
+        |                |            | eq_27304 (mkViterbiDecoder.v:27304) |
+        |                |            | eq_27309 (mkViterbiDecoder.v:27309) |
+        |                |            | eq_27314 (mkViterbiDecoder.v:27314) |
+        |                |            | eq_27319 (mkViterbiDecoder.v:27319) |
+        |                |            | eq_27324 (mkViterbiDecoder.v:27324) |
+        |                |            | eq_27329 (mkViterbiDecoder.v:27329) |
+        |                |            | eq_27334 (mkViterbiDecoder.v:27334) |
+        |                |            | eq_27339 (mkViterbiDecoder.v:27339) |
+        |                |            | eq_27344 (mkViterbiDecoder.v:27344) |
+        |                |            | eq_27349 (mkViterbiDecoder.v:27349) |
+        |                |            | eq_27354 (mkViterbiDecoder.v:27354) |
+        |                |            | eq_27359 (mkViterbiDecoder.v:27359) |
+        |                |            | eq_27364 (mkViterbiDecoder.v:27364) |
+        |                |            | eq_27369 (mkViterbiDecoder.v:27369) |
+        |                |            | eq_27374 (mkViterbiDecoder.v:27374) |
+        |                |            | eq_27379 (mkViterbiDecoder.v:27379) |
+        |                |            | eq_27384 (mkViterbiDecoder.v:27384) |
+        |                |            | eq_27389 (mkViterbiDecoder.v:27389) |
+        |                |            | eq_27394 (mkViterbiDecoder.v:27394) |
+        |                |            | eq_27399 (mkViterbiDecoder.v:27399) |
+        |                |            | eq_27404 (mkViterbiDecoder.v:27404) |
+        |                |            | eq_27409 (mkViterbiDecoder.v:27409) |
+        |                |            | eq_27414 (mkViterbiDecoder.v:27414) |
+        |                |            | eq_27419 (mkViterbiDecoder.v:27419) |
+        |                |            | eq_27424 (mkViterbiDecoder.v:27424) |
+        |                |            | eq_27429 (mkViterbiDecoder.v:27429) |
+        |                |            | eq_27434 (mkViterbiDecoder.v:27434) |
+        |                |            | eq_27439 (mkViterbiDecoder.v:27439) |
+        |                |            | eq_27444 (mkViterbiDecoder.v:27444) |
+        |                |            | eq_27449 (mkViterbiDecoder.v:27449) |
+        |                |            | eq_27454 (mkViterbiDecoder.v:27454) |
+        |                |            | eq_27459 (mkViterbiDecoder.v:27459) |
+        |                |            | eq_27464 (mkViterbiDecoder.v:27464) |
+        |                |            | eq_27469 (mkViterbiDecoder.v:27469) |
+        |                |            | eq_27474 (mkViterbiDecoder.v:27474) |
+        |                |            | eq_27479 (mkViterbiDecoder.v:27479) |
+        |                |            | eq_27484 (mkViterbiDecoder.v:27484) |
+        |                |            | eq_27489 (mkViterbiDecoder.v:27489) |
+        |                |            | eq_27494 (mkViterbiDecoder.v:27494) |
+        |                |            | eq_27499 (mkViterbiDecoder.v:27499) |
+        |                |            | eq_27504 (mkViterbiDecoder.v:27504) |
+        |                |            | eq_27509 (mkViterbiDecoder.v:27509) |
+        |                |            | eq_27514 (mkViterbiDecoder.v:27514) |
+        |                |            | eq_27519 (mkViterbiDecoder.v:27519) |
+        |                |            | eq_27524 (mkViterbiDecoder.v:27524) |
+        |                |            | eq_27529 (mkViterbiDecoder.v:27529) |
+        |                |            | eq_27534 (mkViterbiDecoder.v:27534) |
+        |                |            | eq_27539 (mkViterbiDecoder.v:27539) |
+        |                |            | eq_27544 (mkViterbiDecoder.v:27544) |
+        |                |            | eq_27549 (mkViterbiDecoder.v:27549) |
+        |                |            | eq_27554 (mkViterbiDecoder.v:27554) |
+        |                |            | eq_27559 (mkViterbiDecoder.v:27559) |
+        |                |            | eq_27564 (mkViterbiDecoder.v:27564) |
+        |                |            | eq_27569 (mkViterbiDecoder.v:27569) |
+        |                |            | eq_27574 (mkViterbiDecoder.v:27574) |
+        |                |            | eq_27579 (mkViterbiDecoder.v:27579) |
+        |                |            | eq_27584 (mkViterbiDecoder.v:27584) |
+        |                |            | eq_27589 (mkViterbiDecoder.v:27589) |
+        |                |            | eq_27594 (mkViterbiDecoder.v:27594) |
+        |                |            | eq_27599 (mkViterbiDecoder.v:27599) |
+        |                |            | eq_27604 (mkViterbiDecoder.v:27604) |
+        |                |            | eq_27609 (mkViterbiDecoder.v:27609) |
+        |                |            | eq_27614 (mkViterbiDecoder.v:27614) |
+        |                |            | eq_27619 (mkViterbiDecoder.v:27619) |
+        |                |            | eq_27624 (mkViterbiDecoder.v:27624) |
+        |                |            | eq_27629 (mkViterbiDecoder.v:27629) |
+        |                |            | eq_27634 (mkViterbiDecoder.v:27634) |
+        |                |            | eq_27639 (mkViterbiDecoder.v:27639) |
+        |                |            | eq_27644 (mkViterbiDecoder.v:27644) |
+        |                |            | eq_27649 (mkViterbiDecoder.v:27649) |
+        |                |            | eq_27654 (mkViterbiDecoder.v:27654) |
+        |                |            | eq_27659 (mkViterbiDecoder.v:27659) |
+        |                |            | eq_27664 (mkViterbiDecoder.v:27664) |
+        |                |            | eq_27669 (mkViterbiDecoder.v:27669) |
+        |                |            | eq_27674 (mkViterbiDecoder.v:27674) |
+        |                |            | eq_27679 (mkViterbiDecoder.v:27679) |
+        |                |            | eq_27684 (mkViterbiDecoder.v:27684) |
+        |                |            | eq_27689 (mkViterbiDecoder.v:27689) |
+        |                |            | eq_27694 (mkViterbiDecoder.v:27694) |
+        |                |            | eq_27699 (mkViterbiDecoder.v:27699) |
+        |                |            | eq_27704 (mkViterbiDecoder.v:27704) |
+        |                |            | eq_27709 (mkViterbiDecoder.v:27709) |
+        |                |            | eq_27714 (mkViterbiDecoder.v:27714) |
+        |                |            | eq_27719 (mkViterbiDecoder.v:27719) |
+        |                |            | eq_27724 (mkViterbiDecoder.v:27724) |
+        |                |            | eq_27729 (mkViterbiDecoder.v:27729) |
+        |                |            | eq_27734 (mkViterbiDecoder.v:27734) |
+        |                |            | eq_27739 (mkViterbiDecoder.v:27739) |
+        |                |            | eq_27744 (mkViterbiDecoder.v:27744) |
+        |                |            | eq_27749 (mkViterbiDecoder.v:27749) |
+        |                |            | eq_27754 (mkViterbiDecoder.v:27754) |
+        |                |            | eq_27759 (mkViterbiDecoder.v:27759) |
+        |                |            | eq_27764 (mkViterbiDecoder.v:27764) |
+        |                |            | eq_27769 (mkViterbiDecoder.v:27769) |
+        |                |            | eq_27774 (mkViterbiDecoder.v:27774) |
+        |                |            | eq_27779 (mkViterbiDecoder.v:27779) |
+        |                |            | eq_27784 (mkViterbiDecoder.v:27784) |
+        |                |            | eq_27789 (mkViterbiDecoder.v:27789) |
+        |                |            | eq_27794 (mkViterbiDecoder.v:27794) |
+        |                |            | eq_27799 (mkViterbiDecoder.v:27799) |
+        |                |            | eq_27804 (mkViterbiDecoder.v:27804) |
+        |                |            | eq_27809 (mkViterbiDecoder.v:27809) |
+        |                |            | eq_27814 (mkViterbiDecoder.v:27814) |
+        |                |            | eq_27819 (mkViterbiDecoder.v:27819) |
+        |                |            | eq_27824 (mkViterbiDecoder.v:27824) |
+        |                |            | eq_27829 (mkViterbiDecoder.v:27829) |
+        |                |            | eq_27834 (mkViterbiDecoder.v:27834) |
+        |                |            | eq_27839 (mkViterbiDecoder.v:27839) |
+| *cell*10601    | DW_decode_en   | width=10   | eq_29890 (mkViterbiDecoder.v:29890) |
+        |                |            | eq_29893 (mkViterbiDecoder.v:29893) |
+        |                |            | eq_29896 (mkViterbiDecoder.v:29896) |
+        |                |            | eq_29899 (mkViterbiDecoder.v:29899) |
+        |                |            | eq_29902 (mkViterbiDecoder.v:29902) |
+        |                |            | eq_29905 (mkViterbiDecoder.v:29905) |
+        |                |            | eq_29908 (mkViterbiDecoder.v:29908) |
+        |                |            | eq_29911 (mkViterbiDecoder.v:29911) |
+        |                |            | eq_29914 (mkViterbiDecoder.v:29914) |
+        |                |            | eq_29917 (mkViterbiDecoder.v:29917) |
+        |                |            | eq_29920 (mkViterbiDecoder.v:29920) |
+        |                |            | eq_29923 (mkViterbiDecoder.v:29923) |
+        |                |            | eq_29926 (mkViterbiDecoder.v:29926) |
+        |                |            | eq_29929 (mkViterbiDecoder.v:29929) |
+        |                |            | eq_29932 (mkViterbiDecoder.v:29932) |
+        |                |            | eq_29935 (mkViterbiDecoder.v:29935) |
+        |                |            | eq_29938 (mkViterbiDecoder.v:29938) |
+        |                |            | eq_29941 (mkViterbiDecoder.v:29941) |
+        |                |            | eq_29944 (mkViterbiDecoder.v:29944) |
+        |                |            | eq_29947 (mkViterbiDecoder.v:29947) |
+        |                |            | eq_29950 (mkViterbiDecoder.v:29950) |
+        |                |            | eq_29953 (mkViterbiDecoder.v:29953) |
+        |                |            | eq_29956 (mkViterbiDecoder.v:29956) |
+        |                |            | eq_29959 (mkViterbiDecoder.v:29959) |
+        |                |            | eq_29962 (mkViterbiDecoder.v:29962) |
+        |                |            | eq_29965 (mkViterbiDecoder.v:29965) |
+        |                |            | eq_29968 (mkViterbiDecoder.v:29968) |
+        |                |            | eq_29971 (mkViterbiDecoder.v:29971) |
+        |                |            | eq_29974 (mkViterbiDecoder.v:29974) |
+        |                |            | eq_29977 (mkViterbiDecoder.v:29977) |
+        |                |            | eq_29980 (mkViterbiDecoder.v:29980) |
+        |                |            | eq_29983 (mkViterbiDecoder.v:29983) |
+        |                |            | eq_29986 (mkViterbiDecoder.v:29986) |
+        |                |            | eq_29989 (mkViterbiDecoder.v:29989) |
+        |                |            | eq_29992 (mkViterbiDecoder.v:29992) |
+        |                |            | eq_29995 (mkViterbiDecoder.v:29995) |
+        |                |            | eq_29998 (mkViterbiDecoder.v:29998) |
+        |                |            | eq_30001 (mkViterbiDecoder.v:30001) |
+        |                |            | eq_30004 (mkViterbiDecoder.v:30004) |
+        |                |            | eq_30007 (mkViterbiDecoder.v:30007) |
+        |                |            | eq_30010 (mkViterbiDecoder.v:30010) |
+        |                |            | eq_30013 (mkViterbiDecoder.v:30013) |
+        |                |            | eq_30016 (mkViterbiDecoder.v:30016) |
+        |                |            | eq_30019 (mkViterbiDecoder.v:30019) |
+        |                |            | eq_30022 (mkViterbiDecoder.v:30022) |
+        |                |            | eq_30025 (mkViterbiDecoder.v:30025) |
+        |                |            | eq_30028 (mkViterbiDecoder.v:30028) |
+        |                |            | eq_30031 (mkViterbiDecoder.v:30031) |
+        |                |            | eq_30034 (mkViterbiDecoder.v:30034) |
+        |                |            | eq_30037 (mkViterbiDecoder.v:30037) |
+        |                |            | eq_30040 (mkViterbiDecoder.v:30040) |
+        |                |            | eq_30043 (mkViterbiDecoder.v:30043) |
+        |                |            | eq_30046 (mkViterbiDecoder.v:30046) |
+        |                |            | eq_30049 (mkViterbiDecoder.v:30049) |
+        |                |            | eq_30052 (mkViterbiDecoder.v:30052) |
+        |                |            | eq_30055 (mkViterbiDecoder.v:30055) |
+        |                |            | eq_30058 (mkViterbiDecoder.v:30058) |
+        |                |            | eq_30061 (mkViterbiDecoder.v:30061) |
+        |                |            | eq_30064 (mkViterbiDecoder.v:30064) |
+        |                |            | eq_30067 (mkViterbiDecoder.v:30067) |
+        |                |            | eq_30070 (mkViterbiDecoder.v:30070) |
+        |                |            | eq_30073 (mkViterbiDecoder.v:30073) |
+        |                |            | eq_30076 (mkViterbiDecoder.v:30076) |
+        |                |            | eq_30079 (mkViterbiDecoder.v:30079) |
+| DP_OP_11120J1_122_9750          |            |                            |
+|                | DP_OP_11120J1_122_9750 |    |                            |
+| DP_OP_11121J1_123_9749          |            |                            |
+|                | DP_OP_11121J1_123_9749 |    |                            |
+| DP_OP_11122J1_124_4561          |            |                            |
+|                | DP_OP_11122J1_124_4561 |    |                            |
+| DP_OP_11123J1_125_8736          |            |                            |
+|                | DP_OP_11123J1_125_8736 |    |                            |
+| DP_OP_8780J1_126_6392           |            |                            |
+|                | DP_OP_8780J1_126_6392 |     |                            |
+=============================================================================
+
+Datapath Report for DP_OP_11120J1_122_9750
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_11120J1_122_9750 | mult_29876 (mkViterbiDecoder.v:29876)             |
+|                      | add_29885 (mkViterbiDecoder.v:29885)                |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 10    |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Unsigned | 5     |                                          |
+| T1079 | IFO  | Unsigned | 11    | I1 * I2 (mkViterbiDecoder.v:29876)       |
+| O1    | PO   | Unsigned | 11    | T1079 + I3 (mkViterbiDecoder.v:29885)    |
+==============================================================================
+
+Datapath Report for DP_OP_11121J1_123_9749
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_11121J1_123_9749 | mult_29884 (mkViterbiDecoder.v:29884)             |
+|                      | add_29888 (mkViterbiDecoder.v:29888)                |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 10    |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Unsigned | 5     |                                          |
+| T1082 | IFO  | Unsigned | 10    | I1 * I2 (mkViterbiDecoder.v:29884)       |
+| O1    | PO   | Unsigned | 10    | T1082 + I3 (mkViterbiDecoder.v:29888)    |
+==============================================================================
+
+Datapath Report for DP_OP_11122J1_124_4561
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_11122J1_124_4561 | mult_29880 (mkViterbiDecoder.v:29880)             |
+|                      | mult_add_14337_aco (mkViterbiDecoder.v:14337)       |
+|                      | add_14337_aco (mkViterbiDecoder.v:14337)            |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 5     |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Unsigned | 1     |                                          |
+| I4    | PI   | Unsigned | 5     |                                          |
+| T9961 | IFO  | Unsigned | 10    | I1 * I2 * I3 ( mkViterbiDecoder.v:14337 mkViterbiDecoder.v:29880 ) |
+| O1    | PO   | Unsigned | 10    | T9961 + I4 (mkViterbiDecoder.v:14337)    |
+==============================================================================
+
+Datapath Report for DP_OP_11123J1_125_8736
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_11123J1_125_8736 | mult_29878 (mkViterbiDecoder.v:29878)             |
+|                      | sub_30085 (mkViterbiDecoder.v:30085)                |
+|                      | add_14405 (mkViterbiDecoder.v:14405)                |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 5     |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Signed   | 10    |                                          |
+| T1080 | IFO  | Unsigned | 10    | I1 * I2 (mkViterbiDecoder.v:29878)       |
+| O1    | PO   | Signed   | 10    | I3 - $unsigned(1'b1) + T1080 ( mkViterbiDecoder.v:14405 mkViterbiDecoder.v:30085 ) |
+==============================================================================
+
+Datapath Report for DP_OP_8780J1_126_6392
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_8780J1_126_6392 | sub_30095 (mkViterbiDecoder.v:30095)               |
+|                      | add_30094 (mkViterbiDecoder.v:30094)                |
+|                      | C69400 (mkViterbiDecoder.v:16536)                   |
+|                      | sub_14408 (mkViterbiDecoder.v:14408)                |
+|                      | sub_14409 (mkViterbiDecoder.v:14409)                |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 10    |                                          |
+| I2    | PI   | Unsigned | 10    |                                          |
+| I3    | PI   | Unsigned | 1     |                                          |
+| I4    | PI   | Signed   | 10    |                                          |
+| I5    | PI   | Unsigned | 1     |                                          |
+| T8772 | IFO  | Signed   | 6     | O1[5:0]                                  |
+| T8775 | IFO  | Signed   | 10    | { I3, I5 } ? O1 : I4 (mkViterbiDecoder.v:16536) |
+| O1    | PO   | Signed   | 10    | I1 - I2 (mkViterbiDecoder.v:30095)       |
+| O2    | PO   | Unsigned | 6     | T8772 + $unsigned(1'b1) (mkViterbiDecoder.v:30094) |
+| O3    | PO   | Signed   | 10    | T8775 - $unsigned(1'b1) ( mkViterbiDecoder.v:14408 mkViterbiDecoder.v:14409 ) |
+==============================================================================
+
+
+Datapath Extraction Report
+
+Information: Operator associated with resources 'mult_29876 (mkViterbiDecoder.v:29876)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on the fanout of its driver 'sub_30095 (mkViterbiDecoder.v:30095)'.  (HDL-120)
+
+Information: Operator associated with resources 'sub_30090 (mkViterbiDecoder.v:30090)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on its fanout to operator of resources 'add_29888 (mkViterbiDecoder.v:29888)'.  (HDL-120)
+
+Information: Operator associated with resources 'sub_30100 (mkViterbiDecoder.v:30100)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on its fanout to operator of resources 'lt_30082 (mkViterbiDecoder.v:30082)'.  (HDL-120)
+
+Information: Operator associated with resources 'add_30087 (mkViterbiDecoder.v:30087)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on its fanout.  (HDL-120)
+
+
+Implementation Report
+===============================================================================
+|                    |                  | Current            | Set            |
+| Cell               | Module           | Implementation     | Implementation |
+===============================================================================
+| lt_x_1             | DW_cmp           | apparch (area)     |                |
+| lt_x_2             | DW_cmp           | apparch (area)     |                |
+| add_x_4            | DW01_inc         | apparch (area)     |                |
+| add_x_12           | DW01_inc         | apparch (area)     |                |
+| lt_x_49            | DW_cmp           | apparch (area)     |                |
+| lt_x_50            | DW_cmp           | apparch (area)     |                |
+| add_x_51           | DW01_inc         | apparch (area)     |                |
+| add_x_52           | DW01_inc         | apparch (area)     |                |
+| sub_x_53           | DW01_dec         | apparch (area)     |                |
+| add_x_54           | DW01_inc         | apparch (area)     |                |
+| sub_x_55           | DW01_dec         | apparch (area)     |                |
+| lt_x_6220          | DW_cmp           | apparch (area)     |                |
+| *cell*10600        | DW_decode_en     | cgen (area)        |                |
+| *cell*10601        | DW_decode_en     | cgen (area)        |                |
+| DP_OP_11120J1_122_9750                |                    |                |
+|                    | DP_OP_11120J1_122_9750 | str (area)   |                |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_11121J1_123_9749                |                    |                |
+|                    | DP_OP_11121J1_123_9749 | str (area)   |                |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_11122J1_124_4561                |                    |                |
+|                    | DP_OP_11122J1_124_4561 | str (area)   |                |
+|                    |                  | mult_arch: benc_radix4              |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_11123J1_125_8736                |                    |                |
+|                    | DP_OP_11123J1_125_8736 | str (area)   |                |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_8780J1_126_6392                 |                    |                |
+|                    | DP_OP_8780J1_126_6392 | str (area)    |                |
+===============================================================================
+
+ 
+****************************************
+Design : mkFPAdder
+****************************************
+
+Resource Report for this hierarchy in file
+        /scratch/EE22B022/CS6230/synth/rtl/mkFPAdder.v
+=============================================================================
+| Cell           | Module         | Parameters | Contained Operations       |
+=============================================================================
+| lte_x_9        | DW_cmp         | width=24   | lte_160 (mkFPAdder.v:160)  |
+| lte_x_10       | DW_cmp         | width=8    | lte_162 (mkFPAdder.v:162)  |
+| sub_x_13       | DW01_sub       | width=8    | sub_177 (mkFPAdder.v:177)  |
+| add_x_14       | DW01_inc       | width=8    | add_178 (mkFPAdder.v:178)  |
+| ashr_17        | DW_rightsh     | A_width=24 | srl_187 (mkFPAdder.v:187)  |
+|                |                | SH_width=8 |                            |
+| ashr_18        | DW_rightsh     | A_width=24 | srl_188 (mkFPAdder.v:188)  |
+|                |                | SH_width=8 |                            |
+| sub_x_19       | DW01_sub       | width=8    | sub_189 (mkFPAdder.v:189)  |
+| sub_x_20       | DW01_sub       | width=8    | sub_190 (mkFPAdder.v:190)  |
+| lte_x_21       | DW_cmp         | width=8    | lte_195 (mkFPAdder.v:195)  |
+| ash_22         | DW_leftsh      | A_width=23 | sll_199 (mkFPAdder.v:199)  |
+|                |                | SH_width=8 |                            |
+| DP_OP_64_134_8116               |            |                            |
+|                | DP_OP_64_134_8116 |         |                            |
+| DP_OP_65_135_8116               |            |                            |
+|                | DP_OP_65_135_8116 |         |                            |
+| DP_OP_66_136_8116               |            |                            |
+|                | DP_OP_66_136_8116 |         |                            |
+=============================================================================
+
+Datapath Report for DP_OP_64_134_8116
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_64_134_8116    | sub_207 (mkFPAdder.v:207)                           |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 24    |                                          |
+| I2    | PI   | Unsigned | 24    |                                          |
+| O1    | PO   | Signed   | 25    | I1 - I2 (mkFPAdder.v:207)                |
+==============================================================================
+
+Datapath Report for DP_OP_65_135_8116
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_65_135_8116    | sub_206 (mkFPAdder.v:206)                           |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 24    |                                          |
+| I2    | PI   | Unsigned | 24    |                                          |
+| O1    | PO   | Signed   | 25    | I1 - I2 (mkFPAdder.v:206)                |
+==============================================================================
+
+Datapath Report for DP_OP_66_136_8116
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_66_136_8116    | add_205 (mkFPAdder.v:205)                           |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 24    |                                          |
+| I2    | PI   | Unsigned | 24    |                                          |
+| O1    | PO   | Unsigned | 25    | I1 + I2 (mkFPAdder.v:205)                |
+==============================================================================
+
+
+Implementation Report
+===============================================================================
+|                    |                  | Current            | Set            |
+| Cell               | Module           | Implementation     | Implementation |
+===============================================================================
+| lte_x_9            | DW_cmp           | apparch (area)     |                |
+| lte_x_10           | DW_cmp           | apparch (area)     |                |
+| sub_x_13           | DW01_sub         | apparch (area)     |                |
+| add_x_14           | DW01_inc         | apparch (area)     |                |
+| ashr_17            | DW_rightsh       | astr (area)        |                |
+| ashr_18            | DW_rightsh       | astr (area)        |                |
+| sub_x_19           | DW01_sub         | pparch (area,speed)                 |
+| sub_x_20           | DW01_sub         | pparch (area,speed)                 |
+| lte_x_21           | DW_cmp           | apparch (area)     |                |
+| ash_22             | DW_leftsh        | astr (area)        |                |
+| DP_OP_64_134_8116  | DP_OP_64_134_8116 | str (area,speed)  |                |
+| DP_OP_65_135_8116  | DP_OP_65_135_8116 | str (area,speed)  |                |
+| DP_OP_66_136_8116  | DP_OP_66_136_8116 | str (area,speed)  |                |
+===============================================================================
+
+1

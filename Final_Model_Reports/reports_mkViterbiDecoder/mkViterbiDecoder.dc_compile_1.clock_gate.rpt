@@ -1,0 +1,1284 @@
+ 
+****************************************
+Report : clock_gating
+        -gating_elements
+        -gated
+        -verbose
+Design : mkViterbiDecoder
+Version: U-2022.12
+Date   : Tue Nov 11 08:47:45 2025
+****************************************
+
+Information: Identification of clock-gating cells has not been performed. Pre-existing clock-gating cells will not be reported. (PWR-947)
+--------------------------------------------------------------------------------
+                             Clock Gating Cell Report
+--------------------------------------------------------------------------------
+
+ Clock Gating Bank : clk_gate_stateSubPtr_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_stateSubPtr_reg/CLK = CLK 
+         clk_gate_stateSubPtr_reg/EN = N484 
+
+     OUTPUTS :
+         clk_gate_stateSubPtr_reg/ENCLK = net1868 
+
+     RELATED REGISTERS :
+		stateSubPtr_reg_4_
+		stateSubPtr_reg_3_
+		stateSubPtr_reg_2_
+		stateSubPtr_reg_1_
+		stateSubPtr_reg_0_
+
+ Clock Gating Bank : clk_gate_statePtr_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_statePtr_reg/CLK = CLK 
+         clk_gate_statePtr_reg/EN = N478 
+
+     OUTPUTS :
+         clk_gate_statePtr_reg/ENCLK = net1873 
+
+     RELATED REGISTERS :
+		statePtr_reg_0_
+		statePtr_reg_1_
+		statePtr_reg_4_
+		statePtr_reg_2_
+		statePtr_reg_3_
+
+ Clock Gating Bank : clk_gate_s2_state_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_s2_state_reg/CLK = CLK 
+         clk_gate_s2_state_reg/EN = N473 
+
+     OUTPUTS :
+         clk_gate_s2_state_reg/ENCLK = net1878 
+
+     RELATED REGISTERS :
+		s2_state_reg_3_
+		s2_state_reg_2_
+		s2_state_reg_1_
+		s2_state_reg_0_
+
+ Clock Gating Bank : clk_gate_s1_state_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_s1_state_reg/CLK = CLK 
+         clk_gate_s1_state_reg/EN = N468 
+
+     OUTPUTS :
+         clk_gate_s1_state_reg/ENCLK = net1883 
+
+     RELATED REGISTERS :
+		s1_state_reg_3_
+		s1_state_reg_1_
+		s1_state_reg_2_
+		s1_state_reg_0_
+
+ Clock Gating Bank : clk_gate_s0_state_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_s0_state_reg/CLK = CLK 
+         clk_gate_s0_state_reg/EN = N464 
+
+     OUTPUTS :
+         clk_gate_s0_state_reg/ENCLK = net1888 
+
+     RELATED REGISTERS :
+		s0_state_reg_2_
+		s0_state_reg_0_
+		s0_state_reg_1_
+
+ Clock Gating Bank : clk_gate_regN_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_regN_reg/CLK = CLK 
+         clk_gate_regN_reg/EN = N458 
+
+     OUTPUTS :
+         clk_gate_regN_reg/ENCLK = net1893 
+
+     RELATED REGISTERS :
+		regN_reg_0_
+		regN_reg_1_
+		regN_reg_2_
+		regN_reg_3_
+		regN_reg_4_
+		configured_reg
+		regM_reg_0_
+		regM_reg_1_
+		regM_reg_2_
+		regM_reg_3_
+		regM_reg_4_
+
+ Clock Gating Bank : clk_gate_prevResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_prevResp_reg/CLK = CLK 
+         clk_gate_prevResp_reg/EN = N414 
+
+     OUTPUTS :
+         clk_gate_prevResp_reg/ENCLK = net1898 
+
+     RELATED REGISTERS :
+		prevResp_reg_28_
+		prevResp_reg_31_
+		prevResp_reg_30_
+		prevResp_reg_29_
+		prevResp_reg_27_
+		prevResp_reg_26_
+		prevResp_reg_25_
+		prevResp_reg_24_
+		prevResp_reg_23_
+		prevResp_reg_22_
+		prevResp_reg_21_
+		prevResp_reg_20_
+		prevResp_reg_19_
+		prevResp_reg_18_
+		prevResp_reg_17_
+		prevResp_reg_16_
+		prevResp_reg_15_
+		prevResp_reg_14_
+		prevResp_reg_13_
+		prevResp_reg_12_
+		prevResp_reg_11_
+		prevResp_reg_10_
+		prevResp_reg_9_
+		prevResp_reg_8_
+		prevResp_reg_7_
+		prevResp_reg_6_
+		prevResp_reg_5_
+		prevResp_reg_4_
+		prevResp_reg_3_
+		prevResp_reg_2_
+		prevResp_reg_1_
+		prevResp_reg_0_
+
+ Clock Gating Bank : clk_gate_prevReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_prevReq_reg/CLK = CLK 
+         clk_gate_prevReq_reg/EN = N406 
+
+     OUTPUTS :
+         clk_gate_prevReq_reg/ENCLK = net1903 
+
+     RELATED REGISTERS :
+		prevReq_reg_0_
+		prevReq_reg_1_
+		prevReq_reg_2_
+		prevReq_reg_3_
+		prevReq_reg_4_
+
+ Clock Gating Bank : clk_gate_pathResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_pathResp_reg/CLK = CLK 
+         clk_gate_pathResp_reg/EN = N394 
+
+     OUTPUTS :
+         clk_gate_pathResp_reg/ENCLK = net1908 
+
+     RELATED REGISTERS :
+		pathResp_reg_0_
+		pathResp_reg_1_
+		pathResp_reg_2_
+		pathResp_reg_3_
+		pathResp_reg_4_
+
+ Clock Gating Bank : clk_gate_pathReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_pathReq_reg/CLK = CLK 
+         clk_gate_pathReq_reg/EN = N385 
+
+     OUTPUTS :
+         clk_gate_pathReq_reg/ENCLK = net1913 
+
+     RELATED REGISTERS :
+		pathReq_reg_0_
+		pathReq_reg_1_
+		pathReq_reg_2_
+		pathReq_reg_3_
+		pathReq_reg_4_
+		pathReq_reg_5_
+
+ Clock Gating Bank : clk_gate_maxProb_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_maxProb_reg/CLK = CLK 
+         clk_gate_maxProb_reg/EN = N346 
+
+     OUTPUTS :
+         clk_gate_maxProb_reg/ENCLK = net1923 
+
+     RELATED REGISTERS :
+		maxProb_reg_13_
+		maxProb_reg_4_
+		maxProb_reg_3_
+		maxProb_reg_12_
+		maxProb_reg_22_
+		maxProb_reg_21_
+		maxProb_reg_20_
+		maxProb_reg_16_
+		maxProb_reg_30_
+		maxProb_reg_29_
+		maxProb_reg_24_
+		maxProb_reg_26_
+		maxProb_reg_25_
+		maxProbState_reg_4_
+		maxProbState_reg_3_
+		maxProbState_reg_2_
+		maxProbState_reg_1_
+		maxProbState_reg_0_
+		maxProb_reg_31_
+		maxProb_reg_28_
+		maxProb_reg_27_
+		maxProb_reg_23_
+		maxProb_reg_19_
+		maxProb_reg_18_
+		maxProb_reg_17_
+		maxProb_reg_15_
+		maxProb_reg_14_
+		maxProb_reg_11_
+		maxProb_reg_10_
+		maxProb_reg_9_
+		maxProb_reg_8_
+		maxProb_reg_7_
+		maxProb_reg_6_
+		maxProb_reg_5_
+		maxProb_reg_2_
+		maxProb_reg_1_
+		maxProb_reg_0_
+
+ Clock Gating Bank : clk_gate_inputStart_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_inputStart_reg/CLK = CLK 
+         clk_gate_inputStart_reg/EN = N335 
+
+     OUTPUTS :
+         clk_gate_inputStart_reg/ENCLK = net1928 
+
+     RELATED REGISTERS :
+		inputStart_reg_0_
+		inputStart_reg_1_
+		inputStart_reg_2_
+		inputStart_reg_3_
+		inputStart_reg_4_
+		inputStart_reg_5_
+		inputStart_reg_6_
+		inputStart_reg_7_
+		inputStart_reg_8_
+		inputStart_reg_9_
+
+ Clock Gating Bank : clk_gate_inputResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_inputResp_reg/CLK = CLK 
+         clk_gate_inputResp_reg/EN = N300 
+
+     OUTPUTS :
+         clk_gate_inputResp_reg/ENCLK = net1933 
+
+     RELATED REGISTERS :
+		inputResp_reg_0_
+		inputResp_reg_1_
+		inputResp_reg_2_
+		inputResp_reg_3_
+		inputResp_reg_4_
+		inputResp_reg_5_
+		inputResp_reg_6_
+		inputResp_reg_7_
+		inputResp_reg_8_
+		inputResp_reg_9_
+		inputResp_reg_10_
+		inputResp_reg_11_
+		inputResp_reg_12_
+		inputResp_reg_13_
+		inputResp_reg_14_
+		inputResp_reg_15_
+		inputResp_reg_16_
+		inputResp_reg_17_
+		inputResp_reg_18_
+		inputResp_reg_19_
+		inputResp_reg_20_
+		inputResp_reg_21_
+		inputResp_reg_22_
+		inputResp_reg_23_
+		inputResp_reg_24_
+		inputResp_reg_25_
+		inputResp_reg_26_
+		inputResp_reg_27_
+		inputResp_reg_28_
+		inputResp_reg_29_
+		inputResp_reg_30_
+		inputResp_reg_31_
+
+ Clock Gating Bank : clk_gate_inputReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_inputReq_reg/CLK = CLK 
+         clk_gate_inputReq_reg/EN = N287 
+
+     OUTPUTS :
+         clk_gate_inputReq_reg/ENCLK = net1938 
+
+     RELATED REGISTERS :
+		inputReq_reg_0_
+		inputReq_reg_1_
+		inputReq_reg_2_
+		inputReq_reg_3_
+		inputReq_reg_4_
+		inputReq_reg_5_
+		inputReq_reg_6_
+		inputReq_reg_7_
+		inputReq_reg_8_
+		inputReq_reg_9_
+
+ Clock Gating Bank : clk_gate_inputPtr_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_inputPtr_reg/CLK = CLK 
+         clk_gate_inputPtr_reg/EN = N276 
+
+     OUTPUTS :
+         clk_gate_inputPtr_reg/ENCLK = net1943 
+
+     RELATED REGISTERS :
+		inputPtr_reg_0_
+		inputPtr_reg_1_
+		inputPtr_reg_2_
+		inputPtr_reg_3_
+		inputPtr_reg_4_
+		inputPtr_reg_5_
+		inputPtr_reg_6_
+		inputPtr_reg_7_
+		inputPtr_reg_8_
+		inputPtr_reg_9_
+
+ Clock Gating Bank : clk_gate_currResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_currResp_reg/CLK = CLK 
+         clk_gate_currResp_reg/EN = N237 
+
+     OUTPUTS :
+         clk_gate_currResp_reg/ENCLK = net1948 
+
+     RELATED REGISTERS :
+		currResp_reg_31_
+		currResp_reg_30_
+		currResp_reg_29_
+		currResp_reg_28_
+		currResp_reg_27_
+		currResp_reg_26_
+		currResp_reg_25_
+		currResp_reg_24_
+		currResp_reg_23_
+		currResp_reg_22_
+		currResp_reg_21_
+		currResp_reg_20_
+		currResp_reg_19_
+		currResp_reg_18_
+		currResp_reg_17_
+		currResp_reg_16_
+		currResp_reg_15_
+		currResp_reg_14_
+		currResp_reg_13_
+		currResp_reg_12_
+		currResp_reg_11_
+		currResp_reg_10_
+		currResp_reg_9_
+		currResp_reg_8_
+		currResp_reg_7_
+		currResp_reg_6_
+		currResp_reg_5_
+		currResp_reg_4_
+		currResp_reg_3_
+		currResp_reg_2_
+		currResp_reg_1_
+		currResp_reg_0_
+
+ Clock Gating Bank : clk_gate_currReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_currReq_reg/CLK = CLK 
+         clk_gate_currReq_reg/EN = N229 
+
+     OUTPUTS :
+         clk_gate_currReq_reg/ENCLK = net1953 
+
+     RELATED REGISTERS :
+		currReq_reg_3_
+		currReq_reg_0_
+		currReq_reg_1_
+		currReq_reg_2_
+		currReq_reg_4_
+
+ Clock Gating Bank : clk_gate_backTrackMax_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_backTrackMax_reg/CLK = CLK 
+         clk_gate_backTrackMax_reg/EN = N191 
+
+     OUTPUTS :
+         clk_gate_backTrackMax_reg/ENCLK = net1958 
+
+     RELATED REGISTERS :
+		backTrackMax_reg_31_
+		backTrackMax_reg_30_
+		backTrackMax_reg_29_
+		backTrackMax_reg_28_
+		backTrackMax_reg_27_
+		backTrackMax_reg_26_
+		backTrackMax_reg_25_
+		backTrackMax_reg_24_
+		backTrackMax_reg_23_
+		backTrackMax_reg_22_
+		backTrackMax_reg_21_
+		backTrackMax_reg_20_
+		backTrackMax_reg_19_
+		backTrackMax_reg_18_
+		backTrackMax_reg_17_
+		backTrackMax_reg_16_
+		backTrackMax_reg_15_
+		backTrackMax_reg_14_
+		backTrackMax_reg_13_
+		backTrackMax_reg_12_
+		backTrackMax_reg_11_
+		backTrackMax_reg_10_
+		backTrackMax_reg_9_
+		backTrackMax_reg_8_
+		backTrackMax_reg_7_
+		backTrackMax_reg_6_
+		backTrackMax_reg_5_
+		backTrackMax_reg_4_
+		backTrackMax_reg_3_
+		backTrackMax_reg_2_
+		backTrackMax_reg_1_
+		backTrackMax_reg_0_
+
+ Clock Gating Bank : clk_gate_backResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_backResp_reg/CLK = CLK 
+         clk_gate_backResp_reg/EN = N185 
+
+     OUTPUTS :
+         clk_gate_backResp_reg/ENCLK = net1963 
+
+     RELATED REGISTERS :
+		backResp_reg_0_
+		backResp_reg_1_
+		backResp_reg_2_
+		backResp_reg_3_
+		backResp_reg_4_
+
+ Clock Gating Bank : clk_gate_backReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_backReq_reg/CLK = CLK 
+         clk_gate_backReq_reg/EN = N171 
+
+     OUTPUTS :
+         clk_gate_backReq_reg/ENCLK = net1968 
+
+     RELATED REGISTERS :
+		backReq_reg_0_
+		backReq_reg_1_
+		backReq_reg_2_
+		backReq_reg_3_
+		backReq_reg_4_
+		backReq_reg_5_
+		backReq_reg_6_
+		backReq_reg_7_
+		backReq_reg_8_
+		backReq_reg_9_
+		backReq_reg_10_
+
+ Clock Gating Bank : clk_gate_backPtr_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_backPtr_reg/CLK = CLK 
+         clk_gate_backPtr_reg/EN = N160 
+
+     OUTPUTS :
+         clk_gate_backPtr_reg/ENCLK = net1973 
+
+     RELATED REGISTERS :
+		backPtr_reg_0_
+		backPtr_reg_1_
+		backPtr_reg_2_
+		backPtr_reg_3_
+		backPtr_reg_4_
+		backPtr_reg_5_
+		backPtr_reg_6_
+		backPtr_reg_7_
+		backPtr_reg_8_
+		backPtr_reg_9_
+
+ Clock Gating Bank : clk_gate_bResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_bResp_reg/CLK = CLK 
+         clk_gate_bResp_reg/EN = N125 
+
+     OUTPUTS :
+         clk_gate_bResp_reg/ENCLK = net1978 
+
+     RELATED REGISTERS :
+		bResp_reg_0_
+		bResp_reg_1_
+		bResp_reg_2_
+		bResp_reg_3_
+		bResp_reg_4_
+		bResp_reg_5_
+		bResp_reg_6_
+		bResp_reg_7_
+		bResp_reg_8_
+		bResp_reg_9_
+		bResp_reg_10_
+		bResp_reg_11_
+		bResp_reg_12_
+		bResp_reg_13_
+		bResp_reg_14_
+		bResp_reg_15_
+		bResp_reg_16_
+		bResp_reg_17_
+		bResp_reg_18_
+		bResp_reg_19_
+		bResp_reg_20_
+		bResp_reg_21_
+		bResp_reg_22_
+		bResp_reg_23_
+		bResp_reg_24_
+		bResp_reg_25_
+		bResp_reg_26_
+		bResp_reg_27_
+		bResp_reg_28_
+		bResp_reg_29_
+		bResp_reg_30_
+		bResp_reg_31_
+
+ Clock Gating Bank : clk_gate_bReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_bReq_reg/CLK = CLK 
+         clk_gate_bReq_reg/EN = N112 
+
+     OUTPUTS :
+         clk_gate_bReq_reg/ENCLK = net1983 
+
+     RELATED REGISTERS :
+		bReq_reg_0_
+		bReq_reg_1_
+		bReq_reg_2_
+		bReq_reg_3_
+		bReq_reg_4_
+		bReq_reg_5_
+		bReq_reg_6_
+		bReq_reg_7_
+		bReq_reg_8_
+		bReq_reg_9_
+
+ Clock Gating Bank : clk_gate_aResp_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_aResp_reg/CLK = CLK 
+         clk_gate_aResp_reg/EN = N77 
+
+     OUTPUTS :
+         clk_gate_aResp_reg/ENCLK = net1988 
+
+     RELATED REGISTERS :
+		aResp_reg_0_
+		aResp_reg_1_
+		aResp_reg_2_
+		aResp_reg_3_
+		aResp_reg_4_
+		aResp_reg_5_
+		aResp_reg_6_
+		aResp_reg_7_
+		aResp_reg_8_
+		aResp_reg_9_
+		aResp_reg_10_
+		aResp_reg_11_
+		aResp_reg_12_
+		aResp_reg_13_
+		aResp_reg_14_
+		aResp_reg_15_
+		aResp_reg_16_
+		aResp_reg_17_
+		aResp_reg_18_
+		aResp_reg_19_
+		aResp_reg_20_
+		aResp_reg_21_
+		aResp_reg_22_
+		aResp_reg_23_
+		aResp_reg_24_
+		aResp_reg_25_
+		aResp_reg_26_
+		aResp_reg_27_
+		aResp_reg_28_
+		aResp_reg_29_
+		aResp_reg_30_
+		aResp_reg_31_
+
+ Clock Gating Bank : clk_gate_aReq_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         clk_gate_aReq_reg/CLK = CLK 
+         clk_gate_aReq_reg/EN = N64 
+
+     OUTPUTS :
+         clk_gate_aReq_reg/ENCLK = net1993 
+
+     RELATED REGISTERS :
+		aReq_reg_0_
+		aReq_reg_1_
+		aReq_reg_2_
+		aReq_reg_3_
+		aReq_reg_4_
+		aReq_reg_5_
+		aReq_reg_6_
+		aReq_reg_7_
+		aReq_reg_8_
+		aReq_reg_9_
+
+ Clock Gating Bank : adder/clk_gate_result_reg_reg
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     TEST INFORMATION : 
+
+     INPUTS :
+         adder/clk_gate_result_reg_reg/CLK = CLK 
+         adder/clk_gate_result_reg_reg/EN = n602 
+
+     OUTPUTS :
+         adder/clk_gate_result_reg_reg/ENCLK = net2008 
+
+     RELATED REGISTERS :
+		adder/result_reg_reg_13_
+		adder/result_reg_reg_7_
+		adder/result_reg_reg_11_
+		adder/result_reg_reg_12_
+		adder/result_reg_reg_19_
+		adder/result_reg_reg_3_
+		adder/result_reg_reg_2_
+		adder/result_reg_reg_20_
+		adder/result_reg_reg_26_
+		adder/result_reg_reg_24_
+		adder/result_reg_reg_25_
+		adder/result_reg_reg_1_
+		adder/result_reg_reg_0_
+		adder/result_reg_reg_16_
+		adder/result_reg_reg_14_
+		adder/result_reg_reg_10_
+		adder/result_reg_reg_9_
+		adder/result_reg_reg_8_
+		adder/result_reg_reg_21_
+		adder/result_reg_reg_17_
+		adder/result_reg_reg_6_
+		adder/result_reg_reg_5_
+		adder/result_reg_reg_4_
+		adder/result_reg_reg_15_
+		adder/result_reg_reg_18_
+		adder/result_reg_reg_22_
+		adder/result_reg_reg_23_
+		adder/result_reg_reg_27_
+		adder/result_reg_reg_28_
+		adder/result_reg_reg_29_
+		adder/result_reg_reg_30_
+		adder/result_reg_reg_31_
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+                             Gated Register Report
+--------------------------------------------------------------------------------
+            Clock Gating Bank                    |         Gated Register 
+--------------------------------------------------------------------------------
+                                                 |
+ clk_gate_stateSubPtr_reg                        |       stateSubPtr_reg_4_
+                                                 |       stateSubPtr_reg_3_
+                                                 |       stateSubPtr_reg_2_
+                                                 |       stateSubPtr_reg_1_
+                                                 |       stateSubPtr_reg_0_
+                                                 |
+ clk_gate_statePtr_reg                           |       statePtr_reg_0_
+                                                 |       statePtr_reg_1_
+                                                 |       statePtr_reg_4_
+                                                 |       statePtr_reg_2_
+                                                 |       statePtr_reg_3_
+                                                 |
+ clk_gate_s2_state_reg                           |       s2_state_reg_3_
+                                                 |       s2_state_reg_2_
+                                                 |       s2_state_reg_1_
+                                                 |       s2_state_reg_0_
+                                                 |
+ clk_gate_s1_state_reg                           |       s1_state_reg_3_
+                                                 |       s1_state_reg_1_
+                                                 |       s1_state_reg_2_
+                                                 |       s1_state_reg_0_
+                                                 |
+ clk_gate_s0_state_reg                           |       s0_state_reg_2_
+                                                 |       s0_state_reg_0_
+                                                 |       s0_state_reg_1_
+                                                 |
+ clk_gate_regN_reg                               |       regN_reg_0_
+                                                 |       regN_reg_1_
+                                                 |       regN_reg_2_
+                                                 |       regN_reg_3_
+                                                 |       regN_reg_4_
+                                                 |       configured_reg
+                                                 |       regM_reg_0_
+                                                 |       regM_reg_1_
+                                                 |       regM_reg_2_
+                                                 |       regM_reg_3_
+                                                 |       regM_reg_4_
+                                                 |
+ clk_gate_prevResp_reg                           |       prevResp_reg_28_
+                                                 |       prevResp_reg_31_
+                                                 |       prevResp_reg_30_
+                                                 |       prevResp_reg_29_
+                                                 |       prevResp_reg_27_
+                                                 |       prevResp_reg_26_
+                                                 |       prevResp_reg_25_
+                                                 |       prevResp_reg_24_
+                                                 |       prevResp_reg_23_
+                                                 |       prevResp_reg_22_
+                                                 |       prevResp_reg_21_
+                                                 |       prevResp_reg_20_
+                                                 |       prevResp_reg_19_
+                                                 |       prevResp_reg_18_
+                                                 |       prevResp_reg_17_
+                                                 |       prevResp_reg_16_
+                                                 |       prevResp_reg_15_
+                                                 |       prevResp_reg_14_
+                                                 |       prevResp_reg_13_
+                                                 |       prevResp_reg_12_
+                                                 |       prevResp_reg_11_
+                                                 |       prevResp_reg_10_
+                                                 |       prevResp_reg_9_
+                                                 |       prevResp_reg_8_
+                                                 |       prevResp_reg_7_
+                                                 |       prevResp_reg_6_
+                                                 |       prevResp_reg_5_
+                                                 |       prevResp_reg_4_
+                                                 |       prevResp_reg_3_
+                                                 |       prevResp_reg_2_
+                                                 |       prevResp_reg_1_
+                                                 |       prevResp_reg_0_
+                                                 |
+ clk_gate_prevReq_reg                            |       prevReq_reg_0_
+                                                 |       prevReq_reg_1_
+                                                 |       prevReq_reg_2_
+                                                 |       prevReq_reg_3_
+                                                 |       prevReq_reg_4_
+                                                 |
+ clk_gate_pathResp_reg                           |       pathResp_reg_0_
+                                                 |       pathResp_reg_1_
+                                                 |       pathResp_reg_2_
+                                                 |       pathResp_reg_3_
+                                                 |       pathResp_reg_4_
+                                                 |
+ clk_gate_pathReq_reg                            |       pathReq_reg_0_
+                                                 |       pathReq_reg_1_
+                                                 |       pathReq_reg_2_
+                                                 |       pathReq_reg_3_
+                                                 |       pathReq_reg_4_
+                                                 |       pathReq_reg_5_
+                                                 |
+ clk_gate_maxProb_reg                            |       maxProb_reg_13_
+                                                 |       maxProb_reg_4_
+                                                 |       maxProb_reg_3_
+                                                 |       maxProb_reg_12_
+                                                 |       maxProb_reg_22_
+                                                 |       maxProb_reg_21_
+                                                 |       maxProb_reg_20_
+                                                 |       maxProb_reg_16_
+                                                 |       maxProb_reg_30_
+                                                 |       maxProb_reg_29_
+                                                 |       maxProb_reg_24_
+                                                 |       maxProb_reg_26_
+                                                 |       maxProb_reg_25_
+                                                 |       maxProbState_reg_4_
+                                                 |       maxProbState_reg_3_
+                                                 |       maxProbState_reg_2_
+                                                 |       maxProbState_reg_1_
+                                                 |       maxProbState_reg_0_
+                                                 |       maxProb_reg_31_
+                                                 |       maxProb_reg_28_
+                                                 |       maxProb_reg_27_
+                                                 |       maxProb_reg_23_
+                                                 |       maxProb_reg_19_
+                                                 |       maxProb_reg_18_
+                                                 |       maxProb_reg_17_
+                                                 |       maxProb_reg_15_
+                                                 |       maxProb_reg_14_
+                                                 |       maxProb_reg_11_
+                                                 |       maxProb_reg_10_
+                                                 |       maxProb_reg_9_
+                                                 |       maxProb_reg_8_
+                                                 |       maxProb_reg_7_
+                                                 |       maxProb_reg_6_
+                                                 |       maxProb_reg_5_
+                                                 |       maxProb_reg_2_
+                                                 |       maxProb_reg_1_
+                                                 |       maxProb_reg_0_
+                                                 |
+ clk_gate_inputStart_reg                         |       inputStart_reg_0_
+                                                 |       inputStart_reg_1_
+                                                 |       inputStart_reg_2_
+                                                 |       inputStart_reg_3_
+                                                 |       inputStart_reg_4_
+                                                 |       inputStart_reg_5_
+                                                 |       inputStart_reg_6_
+                                                 |       inputStart_reg_7_
+                                                 |       inputStart_reg_8_
+                                                 |       inputStart_reg_9_
+                                                 |
+ clk_gate_inputResp_reg                          |       inputResp_reg_0_
+                                                 |       inputResp_reg_1_
+                                                 |       inputResp_reg_2_
+                                                 |       inputResp_reg_3_
+                                                 |       inputResp_reg_4_
+                                                 |       inputResp_reg_5_
+                                                 |       inputResp_reg_6_
+                                                 |       inputResp_reg_7_
+                                                 |       inputResp_reg_8_
+                                                 |       inputResp_reg_9_
+                                                 |       inputResp_reg_10_
+                                                 |       inputResp_reg_11_
+                                                 |       inputResp_reg_12_
+                                                 |       inputResp_reg_13_
+                                                 |       inputResp_reg_14_
+                                                 |       inputResp_reg_15_
+                                                 |       inputResp_reg_16_
+                                                 |       inputResp_reg_17_
+                                                 |       inputResp_reg_18_
+                                                 |       inputResp_reg_19_
+                                                 |       inputResp_reg_20_
+                                                 |       inputResp_reg_21_
+                                                 |       inputResp_reg_22_
+                                                 |       inputResp_reg_23_
+                                                 |       inputResp_reg_24_
+                                                 |       inputResp_reg_25_
+                                                 |       inputResp_reg_26_
+                                                 |       inputResp_reg_27_
+                                                 |       inputResp_reg_28_
+                                                 |       inputResp_reg_29_
+                                                 |       inputResp_reg_30_
+                                                 |       inputResp_reg_31_
+                                                 |
+ clk_gate_inputReq_reg                           |       inputReq_reg_0_
+                                                 |       inputReq_reg_1_
+                                                 |       inputReq_reg_2_
+                                                 |       inputReq_reg_3_
+                                                 |       inputReq_reg_4_
+                                                 |       inputReq_reg_5_
+                                                 |       inputReq_reg_6_
+                                                 |       inputReq_reg_7_
+                                                 |       inputReq_reg_8_
+                                                 |       inputReq_reg_9_
+                                                 |
+ clk_gate_inputPtr_reg                           |       inputPtr_reg_0_
+                                                 |       inputPtr_reg_1_
+                                                 |       inputPtr_reg_2_
+                                                 |       inputPtr_reg_3_
+                                                 |       inputPtr_reg_4_
+                                                 |       inputPtr_reg_5_
+                                                 |       inputPtr_reg_6_
+                                                 |       inputPtr_reg_7_
+                                                 |       inputPtr_reg_8_
+                                                 |       inputPtr_reg_9_
+                                                 |
+ clk_gate_currResp_reg                           |       currResp_reg_31_
+                                                 |       currResp_reg_30_
+                                                 |       currResp_reg_29_
+                                                 |       currResp_reg_28_
+                                                 |       currResp_reg_27_
+                                                 |       currResp_reg_26_
+                                                 |       currResp_reg_25_
+                                                 |       currResp_reg_24_
+                                                 |       currResp_reg_23_
+                                                 |       currResp_reg_22_
+                                                 |       currResp_reg_21_
+                                                 |       currResp_reg_20_
+                                                 |       currResp_reg_19_
+                                                 |       currResp_reg_18_
+                                                 |       currResp_reg_17_
+                                                 |       currResp_reg_16_
+                                                 |       currResp_reg_15_
+                                                 |       currResp_reg_14_
+                                                 |       currResp_reg_13_
+                                                 |       currResp_reg_12_
+                                                 |       currResp_reg_11_
+                                                 |       currResp_reg_10_
+                                                 |       currResp_reg_9_
+                                                 |       currResp_reg_8_
+                                                 |       currResp_reg_7_
+                                                 |       currResp_reg_6_
+                                                 |       currResp_reg_5_
+                                                 |       currResp_reg_4_
+                                                 |       currResp_reg_3_
+                                                 |       currResp_reg_2_
+                                                 |       currResp_reg_1_
+                                                 |       currResp_reg_0_
+                                                 |
+ clk_gate_currReq_reg                            |       currReq_reg_3_
+                                                 |       currReq_reg_0_
+                                                 |       currReq_reg_1_
+                                                 |       currReq_reg_2_
+                                                 |       currReq_reg_4_
+                                                 |
+ clk_gate_backTrackMax_reg                       |       backTrackMax_reg_31_
+                                                 |       backTrackMax_reg_30_
+                                                 |       backTrackMax_reg_29_
+                                                 |       backTrackMax_reg_28_
+                                                 |       backTrackMax_reg_27_
+                                                 |       backTrackMax_reg_26_
+                                                 |       backTrackMax_reg_25_
+                                                 |       backTrackMax_reg_24_
+                                                 |       backTrackMax_reg_23_
+                                                 |       backTrackMax_reg_22_
+                                                 |       backTrackMax_reg_21_
+                                                 |       backTrackMax_reg_20_
+                                                 |       backTrackMax_reg_19_
+                                                 |       backTrackMax_reg_18_
+                                                 |       backTrackMax_reg_17_
+                                                 |       backTrackMax_reg_16_
+                                                 |       backTrackMax_reg_15_
+                                                 |       backTrackMax_reg_14_
+                                                 |       backTrackMax_reg_13_
+                                                 |       backTrackMax_reg_12_
+                                                 |       backTrackMax_reg_11_
+                                                 |       backTrackMax_reg_10_
+                                                 |       backTrackMax_reg_9_
+                                                 |       backTrackMax_reg_8_
+                                                 |       backTrackMax_reg_7_
+                                                 |       backTrackMax_reg_6_
+                                                 |       backTrackMax_reg_5_
+                                                 |       backTrackMax_reg_4_
+                                                 |       backTrackMax_reg_3_
+                                                 |       backTrackMax_reg_2_
+                                                 |       backTrackMax_reg_1_
+                                                 |       backTrackMax_reg_0_
+                                                 |
+ clk_gate_backResp_reg                           |       backResp_reg_0_
+                                                 |       backResp_reg_1_
+                                                 |       backResp_reg_2_
+                                                 |       backResp_reg_3_
+                                                 |       backResp_reg_4_
+                                                 |
+ clk_gate_backReq_reg                            |       backReq_reg_0_
+                                                 |       backReq_reg_1_
+                                                 |       backReq_reg_2_
+                                                 |       backReq_reg_3_
+                                                 |       backReq_reg_4_
+                                                 |       backReq_reg_5_
+                                                 |       backReq_reg_6_
+                                                 |       backReq_reg_7_
+                                                 |       backReq_reg_8_
+                                                 |       backReq_reg_9_
+                                                 |       backReq_reg_10_
+                                                 |
+ clk_gate_backPtr_reg                            |       backPtr_reg_0_
+                                                 |       backPtr_reg_1_
+                                                 |       backPtr_reg_2_
+                                                 |       backPtr_reg_3_
+                                                 |       backPtr_reg_4_
+                                                 |       backPtr_reg_5_
+                                                 |       backPtr_reg_6_
+                                                 |       backPtr_reg_7_
+                                                 |       backPtr_reg_8_
+                                                 |       backPtr_reg_9_
+                                                 |
+ clk_gate_bResp_reg                              |       bResp_reg_0_
+                                                 |       bResp_reg_1_
+                                                 |       bResp_reg_2_
+                                                 |       bResp_reg_3_
+                                                 |       bResp_reg_4_
+                                                 |       bResp_reg_5_
+                                                 |       bResp_reg_6_
+                                                 |       bResp_reg_7_
+                                                 |       bResp_reg_8_
+                                                 |       bResp_reg_9_
+                                                 |       bResp_reg_10_
+                                                 |       bResp_reg_11_
+                                                 |       bResp_reg_12_
+                                                 |       bResp_reg_13_
+                                                 |       bResp_reg_14_
+                                                 |       bResp_reg_15_
+                                                 |       bResp_reg_16_
+                                                 |       bResp_reg_17_
+                                                 |       bResp_reg_18_
+                                                 |       bResp_reg_19_
+                                                 |       bResp_reg_20_
+                                                 |       bResp_reg_21_
+                                                 |       bResp_reg_22_
+                                                 |       bResp_reg_23_
+                                                 |       bResp_reg_24_
+                                                 |       bResp_reg_25_
+                                                 |       bResp_reg_26_
+                                                 |       bResp_reg_27_
+                                                 |       bResp_reg_28_
+                                                 |       bResp_reg_29_
+                                                 |       bResp_reg_30_
+                                                 |       bResp_reg_31_
+                                                 |
+ clk_gate_bReq_reg                               |       bReq_reg_0_
+                                                 |       bReq_reg_1_
+                                                 |       bReq_reg_2_
+                                                 |       bReq_reg_3_
+                                                 |       bReq_reg_4_
+                                                 |       bReq_reg_5_
+                                                 |       bReq_reg_6_
+                                                 |       bReq_reg_7_
+                                                 |       bReq_reg_8_
+                                                 |       bReq_reg_9_
+                                                 |
+ clk_gate_aResp_reg                              |       aResp_reg_0_
+                                                 |       aResp_reg_1_
+                                                 |       aResp_reg_2_
+                                                 |       aResp_reg_3_
+                                                 |       aResp_reg_4_
+                                                 |       aResp_reg_5_
+                                                 |       aResp_reg_6_
+                                                 |       aResp_reg_7_
+                                                 |       aResp_reg_8_
+                                                 |       aResp_reg_9_
+                                                 |       aResp_reg_10_
+                                                 |       aResp_reg_11_
+                                                 |       aResp_reg_12_
+                                                 |       aResp_reg_13_
+                                                 |       aResp_reg_14_
+                                                 |       aResp_reg_15_
+                                                 |       aResp_reg_16_
+                                                 |       aResp_reg_17_
+                                                 |       aResp_reg_18_
+                                                 |       aResp_reg_19_
+                                                 |       aResp_reg_20_
+                                                 |       aResp_reg_21_
+                                                 |       aResp_reg_22_
+                                                 |       aResp_reg_23_
+                                                 |       aResp_reg_24_
+                                                 |       aResp_reg_25_
+                                                 |       aResp_reg_26_
+                                                 |       aResp_reg_27_
+                                                 |       aResp_reg_28_
+                                                 |       aResp_reg_29_
+                                                 |       aResp_reg_30_
+                                                 |       aResp_reg_31_
+                                                 |
+ clk_gate_aReq_reg                               |       aReq_reg_0_
+                                                 |       aReq_reg_1_
+                                                 |       aReq_reg_2_
+                                                 |       aReq_reg_3_
+                                                 |       aReq_reg_4_
+                                                 |       aReq_reg_5_
+                                                 |       aReq_reg_6_
+                                                 |       aReq_reg_7_
+                                                 |       aReq_reg_8_
+                                                 |       aReq_reg_9_
+                                                 |
+ adder/clk_gate_result_reg_reg                   |       adder/result_reg_reg_13_
+                                                 |       adder/result_reg_reg_7_
+                                                 |       adder/result_reg_reg_11_
+                                                 |       adder/result_reg_reg_12_
+                                                 |       adder/result_reg_reg_19_
+                                                 |       adder/result_reg_reg_3_
+                                                 |       adder/result_reg_reg_2_
+                                                 |       adder/result_reg_reg_20_
+                                                 |       adder/result_reg_reg_26_
+                                                 |       adder/result_reg_reg_24_
+                                                 |       adder/result_reg_reg_25_
+                                                 |       adder/result_reg_reg_1_
+                                                 |       adder/result_reg_reg_0_
+                                                 |       adder/result_reg_reg_16_
+                                                 |       adder/result_reg_reg_14_
+                                                 |       adder/result_reg_reg_10_
+                                                 |       adder/result_reg_reg_9_
+                                                 |       adder/result_reg_reg_8_
+                                                 |       adder/result_reg_reg_21_
+                                                 |       adder/result_reg_reg_17_
+                                                 |       adder/result_reg_reg_6_
+                                                 |       adder/result_reg_reg_5_
+                                                 |       adder/result_reg_reg_4_
+                                                 |       adder/result_reg_reg_15_
+                                                 |       adder/result_reg_reg_18_
+                                                 |       adder/result_reg_reg_22_
+                                                 |       adder/result_reg_reg_23_
+                                                 |       adder/result_reg_reg_27_
+                                                 |       adder/result_reg_reg_28_
+                                                 |       adder/result_reg_reg_29_
+                                                 |       adder/result_reg_reg_30_
+                                                 |       adder/result_reg_reg_31_
+                                                 |
+--------------------------------------------------------------------------------
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------
+          |    Number of Clock gating elements    |       26         |
+          |                                       |                  |
+          |    Number of Gated registers          |   390 (93.75%)   |
+          |                                       |                  |
+          |    Number of Ungated registers        |    26 (6.25%)    |
+          |                                       |                  |
+          |    Total number of registers          |      416         |
+          ------------------------------------------------------------
+
+
+
+                             Clock Gating Report by Origin
+          +-------------------------------------------------+------------------+
+          |                                                 |    Actual (%)    |
+          |                                                 |    Count         |
+          +-------------------------------------------------+------------------+
+          |  Number of tool-inserted clock gating elements  |    26 (100.00%)  |
+          |                                                 |                  |
+          |  Number of pre-existing clock gating elements   |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of gated registers                      |   390 (93.75%)   |
+          |                                                 |                  |
+          |  Number of tool-inserted gated registers        |   390 (93.75%)   |
+          |                                                 |                  |
+          |  Number of pre-existing gated registers         |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of ungated registers                    |    26 (6.25%)    |
+          |                                                 |                  |
+          |  Number of registers                            |      416         |
+          +-------------------------------------------------+------------------+
+
+
+
+1

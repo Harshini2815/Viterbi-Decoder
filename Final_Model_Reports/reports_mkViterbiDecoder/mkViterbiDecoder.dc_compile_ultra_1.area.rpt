@@ -1,0 +1,70 @@
+ 
+****************************************
+Report : area
+Design : mkViterbiDecoder
+Version: U-2022.12
+Date   : Tue Nov 11 08:47:45 2025
+****************************************
+
+Library(s) Used:
+
+    saed32lvt_ss0p75v25c (File: /home/tools/pdk/SAED32nm_EDK_02_2024/lib/stdcell_lvt/db_nldm/saed32lvt_ss0p75v25c.db)
+
+Number of ports:                          595
+Number of nets:                          4646
+Number of cells:                         4070
+Number of combinational cells:           3599
+Number of sequential cells:               442
+Number of macros/black boxes:               0
+Number of buf/inv:                        620
+Number of references:                      71
+
+Combinational area:               8227.657909
+Buf/Inv area:                      815.548099
+Noncombinational area:            2881.484763
+Macro/Black Box area:                0.000000
+Net Interconnect area:            2437.963288
+
+Total cell area:                 11109.142671
+Total area:                      13547.105959
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area           Local cell area
+                                  -------------------  ---------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-     Noncombi-  Black-
+                                  Total       Total    national   national   boxes   Design
+--------------------------------  ----------  -------  ---------  ---------  ------  ----------------------------------------
+mkViterbiDecoder                  11109.1427    100.0  3493.2093  2537.8821  0.0000  mkViterbiDecoder
+adder                              4868.3825     43.8  4648.5479   211.4478  0.0000  mkFPAdder
+adder/clk_gate_result_reg_reg         8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkFPAdder
+clk_gate_aReq_reg                     8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_0
+clk_gate_aResp_reg                    8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_1
+clk_gate_bReq_reg                     8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_2
+clk_gate_bResp_reg                    8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_3
+clk_gate_backPtr_reg                  8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_4
+clk_gate_backReq_reg                  8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_5
+clk_gate_backResp_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_6
+clk_gate_backTrackMax_reg             8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_7
+clk_gate_currReq_reg                  8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_8
+clk_gate_currResp_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_9
+clk_gate_inputPtr_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_10
+clk_gate_inputReq_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_11
+clk_gate_inputResp_reg                8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_12
+clk_gate_inputStart_reg               8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_13
+clk_gate_maxProb_reg                  8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_14
+clk_gate_pathReq_reg                  8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_16
+clk_gate_pathResp_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_17
+clk_gate_prevReq_reg                  8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_18
+clk_gate_prevResp_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_19
+clk_gate_regN_reg                     8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_20
+clk_gate_s0_state_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_21
+clk_gate_s1_state_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_22
+clk_gate_s2_state_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_23
+clk_gate_statePtr_reg                 8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_24
+clk_gate_stateSubPtr_reg              8.3868      0.1     3.3039     5.0829  0.0000  SNPS_CLOCK_GATE_HIGH_mkViterbiDecoder_25
+--------------------------------  ----------  -------  ---------  ---------  ------  ----------------------------------------
+Total                                                  8227.6579  2881.4848  0.0000
+
+1

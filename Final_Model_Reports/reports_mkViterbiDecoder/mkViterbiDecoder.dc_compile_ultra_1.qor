@@ -1,0 +1,96 @@
+ 
+****************************************
+Report : qor
+Design : mkViterbiDecoder
+Version: U-2022.12
+Date   : Tue Nov 11 08:47:44 2025
+****************************************
+
+
+  Timing Path Group 'CLK'
+  -----------------------------------
+  Levels of Logic:              26.00
+  Critical Path Length:          2.41
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      6.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.64
+  Total Hold Violation:        -12.12
+  No. of Hold Violations:       22.00
+  -----------------------------------
+
+  Timing Path Group 'f2f'
+  -----------------------------------
+  Levels of Logic:              53.00
+  Critical Path Length:          4.91
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      6.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.78
+  Total Hold Violation:       -193.32
+  No. of Hold Violations:      309.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         27
+  Hierarchical Port Count:        179
+  Leaf Cell Count:               4041
+  Buf/Inv Cell Count:             620
+  Buf Cell Count:                   9
+  Inv Cell Count:                 611
+  CT Buf/Inv Cell Count:           26
+  Combinational Cell Count:      3599
+  Sequential Cell Count:          442
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:     8227.657909
+  Noncombinational Area:  2881.484763
+  Buf/Inv Area:            815.548099
+  Total Buffer Area:            18.30
+  Total Inverter Area:         797.25
+  Macro/Black Box Area:      0.000000
+  Net Area:               2437.963288
+  -----------------------------------
+  Cell Area:             11109.142671
+  Design Area:           13547.105959
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          4469
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: varaha-eda.cs.iitm.ac.in
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    1.13
+  Logic Optimization:                116.85
+  Mapping Optimization:              152.93
+  -----------------------------------------
+  Overall Compile Time:              330.55
+  Overall Compile Wall Clock Time:    41.98
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.78  TNS: 205.44  Number of Violating Paths: 331
+
+  --------------------------------------------------------------------
+
+
+1

@@ -1,0 +1,267 @@
+ 
+****************************************
+Report : resources
+Design : mkViterbiDecoder
+Version: U-2022.12
+Date   : Tue Nov 11 08:47:45 2025
+****************************************
+
+
+Resource Report for this hierarchy in file
+        /scratch/EE22B022/CS6230/synth/rtl/mkViterbiDecoder.v
+=============================================================================
+| Cell           | Module         | Parameters | Contained Operations       |
+=============================================================================
+| lt_x_1         | DW_cmp         | width=32   | lt_1200 (mkViterbiDecoder.v:1200) |
+| lt_x_2         | DW_cmp         | width=5    | lt_1200_2 (mkViterbiDecoder.v:1200) |
+| add_x_3        | DW01_inc       | width=10   | add_1242 (mkViterbiDecoder.v:1242) |
+| add_x_4        | DW01_inc       | width=6    | add_1243 (mkViterbiDecoder.v:1243) |
+| add_x_6        | DW01_inc       | width=5    | add_1350 (mkViterbiDecoder.v:1350) |
+| lt_x_16        | DW_cmp         | width=32   | lt_1801 (mkViterbiDecoder.v:1801) |
+| lt_x_17        | DW_cmp         | width=5    | lt_1802 (mkViterbiDecoder.v:1802) |
+| lt_x_18        | DW_cmp         | width=5    | lt_1803 (mkViterbiDecoder.v:1803) |
+| add_x_19       | DW01_inc       | width=5    | add_1806 (mkViterbiDecoder.v:1806) |
+| add_x_20       | DW01_inc       | width=5    | add_1808 (mkViterbiDecoder.v:1808) |
+| sub_x_21       | DW01_dec       | width=5    | sub_1810 (mkViterbiDecoder.v:1810) |
+| sub_x_22       | DW01_dec       | width=5    | sub_1817 (mkViterbiDecoder.v:1817) |
+| DP_OP_240J1_122_4561            |            |                            |
+|                | DP_OP_240J1_122_4561 |      |                            |
+| DP_OP_241J1_123_8736            |            |                            |
+|                | DP_OP_241J1_123_8736 |      |                            |
+| DP_OP_37J1_127_5135             |            |                            |
+|                | DP_OP_37J1_127_5135 |       |                            |
+| DP_OP_159J1_124_5698            |            |                            |
+|                | DP_OP_159J1_124_5698 |      |                            |
+=============================================================================
+
+Datapath Report for DP_OP_240J1_122_4561
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_240J1_122_4561 | mult_1797 (mkViterbiDecoder.v:1797)                 |
+|                      | mult_add_1228_aco (mkViterbiDecoder.v:1228)         |
+|                      | add_1228_aco (mkViterbiDecoder.v:1228)              |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 5     |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Unsigned | 1     |                                          |
+| I4    | PI   | Unsigned | 5     |                                          |
+| T235  | IFO  | Unsigned | 10    | I1 * I2 * I3 ( mkViterbiDecoder.v:1228 mkViterbiDecoder.v:1797 ) |
+| O1    | PO   | Unsigned | 10    | T235 + I4 (mkViterbiDecoder.v:1228)      |
+==============================================================================
+
+Datapath Report for DP_OP_241J1_123_8736
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_241J1_123_8736 | mult_1795 (mkViterbiDecoder.v:1795)                 |
+|                      | sub_1804 (mkViterbiDecoder.v:1804)                  |
+|                      | add_1231 (mkViterbiDecoder.v:1231)                  |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 5     |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Signed   | 10    |                                          |
+| T25   | IFO  | Unsigned | 10    | I1 * I2 (mkViterbiDecoder.v:1795)        |
+| O1    | PO   | Signed   | 10    | I3 - $unsigned(1'b1) + T25 ( mkViterbiDecoder.v:1231 mkViterbiDecoder.v:1804 ) |
+==============================================================================
+
+Datapath Report for DP_OP_37J1_127_5135
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_37J1_127_5135  | mult_1793 (mkViterbiDecoder.v:1793)                 |
+|                      | mult_1791 (mkViterbiDecoder.v:1791)                 |
+|                      | add_1236 (mkViterbiDecoder.v:1236)                  |
+|                      | add_1239 (mkViterbiDecoder.v:1239)                  |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 10    |                                          |
+| I2    | PI   | Unsigned | 5     |                                          |
+| I3    | PI   | Unsigned | 5     |                                          |
+| T31   | IFO  | Unsigned | 11    | I1 * I2 ( mkViterbiDecoder.v:1791 mkViterbiDecoder.v:1793 ) |
+| O1    | PO   | Unsigned | 11    | T31 + I3 ( mkViterbiDecoder.v:1236 mkViterbiDecoder.v:1239 ) |
+==============================================================================
+
+Datapath Report for DP_OP_159J1_124_5698
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_159J1_124_5698 | sub_1812 (mkViterbiDecoder.v:1812)                  |
+|                      | add_1811 (mkViterbiDecoder.v:1811)                  |
+|                      | C3209 (mkViterbiDecoder.v:1324)                     |
+|                      | sub_1234 (mkViterbiDecoder.v:1234)                  |
+|                      | sub_1235 (mkViterbiDecoder.v:1235)                  |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 10    |                                          |
+| I2    | PI   | Unsigned | 10    |                                          |
+| I3    | PI   | Signed   | 10    |                                          |
+| I4    | PI   | Unsigned | 1     |                                          |
+| I5    | PI   | Unsigned | 1     |                                          |
+| T151  | IFO  | Signed   | 6     | O1[5:0]                                  |
+| T154  | IFO  | Signed   | 10    | { I4, I5 } ? I3 : O1 (mkViterbiDecoder.v:1324) |
+| O1    | PO   | Signed   | 10    | I1 - I2 (mkViterbiDecoder.v:1812)        |
+| O2    | PO   | Unsigned | 6     | T151 + $unsigned(1'b1) (mkViterbiDecoder.v:1811) |
+| O3    | PO   | Signed   | 10    | T154 - $unsigned(1'b1) ( mkViterbiDecoder.v:1234 mkViterbiDecoder.v:1235 ) |
+==============================================================================
+
+
+Datapath Extraction Report
+
+Information: Operator associated with resources 'sub_1817 (mkViterbiDecoder.v:1817)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on its fanout to operator of resources 'lt_1802 (mkViterbiDecoder.v:1802)'.  (HDL-120)
+
+Information: Operator associated with resources 'add_1806 (mkViterbiDecoder.v:1806)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on its fanout.  (HDL-120)
+
+Information: Operator associated with resources 'sub_1810 (mkViterbiDecoder.v:1810)' in design 'mkViterbiDecoder' breaks the datapath extraction because there is leakage due to truncation on its fanout to operator of resources 'add_1239 (mkViterbiDecoder.v:1239)'.  (HDL-120)
+
+
+Implementation Report
+===============================================================================
+|                    |                  | Current            | Set            |
+| Cell               | Module           | Implementation     | Implementation |
+===============================================================================
+| lt_x_1             | DW_cmp           | apparch (area)     |                |
+| lt_x_2             | DW_cmp           | apparch (area)     |                |
+| add_x_3            | DW01_inc         | apparch (area)     |                |
+| add_x_4            | DW01_inc         | apparch (area)     |                |
+| add_x_6            | DW01_inc         | apparch (area)     |                |
+| lt_x_16            | DW_cmp           | apparch (area)     |                |
+| lt_x_17            | DW_cmp           | apparch (area)     |                |
+| lt_x_18            | DW_cmp           | apparch (area)     |                |
+| add_x_19           | DW01_inc         | apparch (area)     |                |
+| add_x_20           | DW01_inc         | apparch (area)     |                |
+| sub_x_21           | DW01_dec         | apparch (area)     |                |
+| sub_x_22           | DW01_dec         | apparch (area)     |                |
+| DP_OP_240J1_122_4561                  |                    |                |
+|                    | DP_OP_240J1_122_4561 | str (area)     |                |
+|                    |                  | mult_arch: benc_radix4              |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_241J1_123_8736                  |                    |                |
+|                    | DP_OP_241J1_123_8736 | str (area)     |                |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_37J1_127_5135                   |                    |                |
+|                    | DP_OP_37J1_127_5135 | str (area)      |                |
+|                    |                  | mult_arch: and     |                |
+| DP_OP_159J1_124_5698                  |                    |                |
+|                    | DP_OP_159J1_124_5698 | str (area)     |                |
+===============================================================================
+
+ 
+****************************************
+Design : mkFPAdder
+****************************************
+
+Resource Report for this hierarchy in file
+        /scratch/EE22B022/CS6230/synth/rtl/mkFPAdder.v
+=============================================================================
+| Cell           | Module         | Parameters | Contained Operations       |
+=============================================================================
+| lte_x_9        | DW_cmp         | width=24   | lte_160 (mkFPAdder.v:160)  |
+| lte_x_10       | DW_cmp         | width=8    | lte_162 (mkFPAdder.v:162)  |
+| sub_x_13       | DW01_sub       | width=8    | sub_177 (mkFPAdder.v:177)  |
+| add_x_14       | DW01_inc       | width=8    | add_178 (mkFPAdder.v:178)  |
+| ashr_17        | DW_rightsh     | A_width=24 | srl_187 (mkFPAdder.v:187)  |
+|                |                | SH_width=8 |                            |
+| ashr_18        | DW_rightsh     | A_width=24 | srl_188 (mkFPAdder.v:188)  |
+|                |                | SH_width=8 |                            |
+| sub_x_19       | DW01_sub       | width=8    | sub_189 (mkFPAdder.v:189)  |
+| sub_x_20       | DW01_sub       | width=8    | sub_190 (mkFPAdder.v:190)  |
+| lte_x_21       | DW_cmp         | width=8    | lte_195 (mkFPAdder.v:195)  |
+| ash_22         | DW_leftsh      | A_width=23 | sll_199 (mkFPAdder.v:199)  |
+|                |                | SH_width=8 |                            |
+| DP_OP_64_135_8116               |            |                            |
+|                | DP_OP_64_135_8116 |         |                            |
+| DP_OP_65_136_8116               |            |                            |
+|                | DP_OP_65_136_8116 |         |                            |
+| DP_OP_66_137_8116               |            |                            |
+|                | DP_OP_66_137_8116 |         |                            |
+=============================================================================
+
+Datapath Report for DP_OP_64_135_8116
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_64_135_8116    | sub_207 (mkFPAdder.v:207)                           |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 24    |                                          |
+| I2    | PI   | Unsigned | 24    |                                          |
+| O1    | PO   | Signed   | 25    | I1 - I2 (mkFPAdder.v:207)                |
+==============================================================================
+
+Datapath Report for DP_OP_65_136_8116
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_65_136_8116    | sub_206 (mkFPAdder.v:206)                           |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 24    |                                          |
+| I2    | PI   | Unsigned | 24    |                                          |
+| O1    | PO   | Signed   | 25    | I1 - I2 (mkFPAdder.v:206)                |
+==============================================================================
+
+Datapath Report for DP_OP_66_137_8116
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_66_137_8116    | add_205 (mkFPAdder.v:205)                           |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 24    |                                          |
+| I2    | PI   | Unsigned | 24    |                                          |
+| O1    | PO   | Unsigned | 25    | I1 + I2 (mkFPAdder.v:205)                |
+==============================================================================
+
+
+Implementation Report
+===============================================================================
+|                    |                  | Current            | Set            |
+| Cell               | Module           | Implementation     | Implementation |
+===============================================================================
+| lte_x_9            | DW_cmp           | apparch (area)     |                |
+| lte_x_10           | DW_cmp           | apparch (area)     |                |
+| sub_x_13           | DW01_sub         | apparch (area)     |                |
+| add_x_14           | DW01_inc         | apparch (area)     |                |
+| ashr_17            | DW_rightsh       | astr (area)        |                |
+| ashr_18            | DW_rightsh       | astr (area)        |                |
+| sub_x_19           | DW01_sub         | pparch (area,speed)                 |
+| sub_x_20           | DW01_sub         | pparch (area,speed)                 |
+| lte_x_21           | DW_cmp           | apparch (area)     |                |
+| ash_22             | DW_leftsh        | astr (area)        |                |
+| DP_OP_64_135_8116  | DP_OP_64_135_8116 | str (area,speed)  |                |
+| DP_OP_65_136_8116  | DP_OP_65_136_8116 | str (area,speed)  |                |
+| DP_OP_66_137_8116  | DP_OP_66_137_8116 | str (area,speed)  |                |
+===============================================================================
+
+1
